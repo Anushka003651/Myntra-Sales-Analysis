@@ -25,3 +25,4 @@ Power BI | SQL | Data Visualization | Data Analysis | DAX | Interactive Dashboar
 📚 What I learned:
 
 This project helped me understand how raw e-commerce data can be transformed into meaningful business insights using Power BI, while also strengthening my understanding of SQL data handling, data import, table management and querying.
+
