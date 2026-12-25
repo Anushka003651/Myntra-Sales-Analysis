@@ -1,0 +1,1001 @@
+order_id,product_name,category,brand,gender,size,price,quantity,city,payment_method,order_date,rating
+1,"Running Shoes",Footwear,Puma,Men,M,636.00,2,Mumbai,Card,2026-01-02,3.1
+2,Jeans,"Western Wear",Levis,Women,L,773.00,3,Lucknow,COD,2026-01-03,3.2
+3,T-Shirt,Topwear,Roadster,Men,XL,910.00,4,Bangalore,"Net Banking",2026-01-04,3.3
+4,Handbag,Accessories,Lavie,Women,28,1047.00,1,Jaipur,UPI,2026-01-05,3.4
+5,Saree,"Indian Wear",H&M,Men,30,1184.00,2,Bareilly,Card,2026-01-06,3.5
+6,Hoodie,Activewear,Nike,Women,S,1321.00,3,Pune,COD,2026-01-07,3.6
+7,Sneakers,"Formal Wear","Mast & Harbour",Men,M,1458.00,4,Hyderabad,"Net Banking",2026-01-08,3.7
+8,Dress,"Ethnic Wear",Wrogn,Women,L,1595.00,1,Chennai,UPI,2026-01-09,3.8
+9,Shirt,Footwear,HRX,Men,XL,1732.00,2,Kolkata,Card,2026-01-10,3.9
+10,"Kurta Set","Western Wear",Libas,Women,28,1869.00,3,Agra,COD,2026-01-11,4.0
+11,"Running Shoes",Topwear,Puma,Men,30,2006.00,4,Noida,"Net Banking",2026-01-12,4.1
+12,Jeans,Accessories,Levis,Women,S,2143.00,1,Gurgaon,UPI,2026-01-13,4.2
+13,T-Shirt,"Indian Wear",Roadster,Men,M,2280.00,2,Ahmedabad,Card,2026-01-14,4.3
+14,Handbag,Activewear,Lavie,Women,L,2417.00,3,Chandigarh,COD,2026-01-15,4.4
+15,Saree,"Formal Wear",H&M,Men,XL,2554.00,4,Delhi,"Net Banking",2026-01-16,4.5
+16,Hoodie,"Ethnic Wear",Nike,Women,28,2691.00,1,Mumbai,UPI,2026-01-17,4.6
+17,Sneakers,Footwear,"Mast & Harbour",Men,30,2828.00,2,Lucknow,Card,2026-01-18,4.7
+18,Dress,"Western Wear",Wrogn,Women,S,2965.00,3,Bangalore,COD,2026-01-19,4.8
+19,Shirt,Topwear,HRX,Men,M,3102.00,4,Jaipur,"Net Banking",2026-01-20,4.9
+20,"Kurta Set",Accessories,Libas,Women,L,3239.00,1,Bareilly,UPI,2026-01-21,5.0
+21,"Running Shoes","Indian Wear",Puma,Men,XL,3376.00,2,Pune,Card,2026-01-22,3.0
+22,Jeans,Activewear,Levis,Women,28,3513.00,3,Hyderabad,COD,2026-01-23,3.1
+23,T-Shirt,"Formal Wear",Roadster,Men,30,3650.00,4,Chennai,"Net Banking",2026-01-24,3.2
+24,Handbag,"Ethnic Wear",Lavie,Women,S,3787.00,1,Kolkata,UPI,2026-01-25,3.3
+25,Saree,Footwear,H&M,Men,M,3924.00,2,Agra,Card,2026-01-26,3.4
+26,Hoodie,"Western Wear",Nike,Women,L,4061.00,3,Noida,COD,2026-01-27,3.5
+27,Sneakers,Topwear,"Mast & Harbour",Men,XL,4198.00,4,Gurgaon,"Net Banking",2026-01-28,3.6
+28,Dress,Accessories,Wrogn,Women,28,4335.00,1,Ahmedabad,UPI,2026-01-29,3.7
+29,Shirt,"Indian Wear",HRX,Men,30,4472.00,2,Chandigarh,Card,2026-01-30,3.8
+30,"Kurta Set",Activewear,Libas,Women,S,4609.00,3,Delhi,COD,2026-01-31,3.9
+31,"Running Shoes","Formal Wear",Puma,Men,M,4746.00,4,Mumbai,"Net Banking",2026-02-01,4.0
+32,Jeans,"Ethnic Wear",Levis,Women,L,4883.00,1,Lucknow,UPI,2026-02-02,4.1
+33,T-Shirt,Footwear,Roadster,Men,XL,519.00,2,Bangalore,Card,2026-02-03,4.2
+34,Handbag,"Western Wear",Lavie,Women,28,656.00,3,Jaipur,COD,2026-02-04,4.3
+35,Saree,Topwear,H&M,Men,30,793.00,4,Bareilly,"Net Banking",2026-02-05,4.4
+36,Hoodie,Accessories,Nike,Women,S,930.00,1,Pune,UPI,2026-02-06,4.5
+37,Sneakers,"Indian Wear","Mast & Harbour",Men,M,1067.00,2,Hyderabad,Card,2026-02-07,4.6
+38,Dress,Activewear,Wrogn,Women,L,1204.00,3,Chennai,COD,2026-02-08,4.7
+39,Shirt,"Formal Wear",HRX,Men,XL,1341.00,4,Kolkata,"Net Banking",2026-02-09,4.8
+40,"Kurta Set","Ethnic Wear",Libas,Women,28,1478.00,1,Agra,UPI,2026-02-10,4.9
+41,"Running Shoes",Footwear,Puma,Men,30,1615.00,2,Noida,Card,2026-02-11,5.0
+42,Jeans,"Western Wear",Levis,Women,S,1752.00,3,Gurgaon,COD,2026-02-12,3.0
+43,T-Shirt,Topwear,Roadster,Men,M,1889.00,4,Ahmedabad,"Net Banking",2026-02-13,3.1
+44,Handbag,Accessories,Lavie,Women,L,2026.00,1,Chandigarh,UPI,2026-02-14,3.2
+45,Saree,"Indian Wear",H&M,Men,XL,2163.00,2,Delhi,Card,2026-02-15,3.3
+46,Hoodie,Activewear,Nike,Women,28,2300.00,3,Mumbai,COD,2026-02-16,3.4
+47,Sneakers,"Formal Wear","Mast & Harbour",Men,30,2437.00,4,Lucknow,"Net Banking",2026-02-17,3.5
+48,Dress,"Ethnic Wear",Wrogn,Women,S,2574.00,1,Bangalore,UPI,2026-02-18,3.6
+49,Shirt,Footwear,HRX,Men,M,2711.00,2,Jaipur,Card,2026-02-19,3.7
+50,"Kurta Set","Western Wear",Libas,Women,L,2848.00,3,Bareilly,COD,2026-02-20,3.8
+51,"Running Shoes",Topwear,Puma,Men,XL,2985.00,4,Pune,"Net Banking",2026-02-21,3.9
+52,Jeans,Accessories,Levis,Women,28,3122.00,1,Hyderabad,UPI,2026-02-22,4.0
+53,T-Shirt,"Indian Wear",Roadster,Men,30,3259.00,2,Chennai,Card,2026-02-23,4.1
+54,Handbag,Activewear,Lavie,Women,S,3396.00,3,Kolkata,COD,2026-02-24,4.2
+55,Saree,"Formal Wear",H&M,Men,M,3533.00,4,Agra,"Net Banking",2026-02-25,4.3
+56,Hoodie,"Ethnic Wear",Nike,Women,L,3670.00,1,Noida,UPI,2026-02-26,4.4
+57,Sneakers,Footwear,"Mast & Harbour",Men,XL,3807.00,2,Gurgaon,Card,2026-02-27,4.5
+58,Dress,"Western Wear",Wrogn,Women,28,3944.00,3,Ahmedabad,COD,2026-02-28,4.6
+59,Shirt,Topwear,HRX,Men,30,4081.00,4,Chandigarh,"Net Banking",2026-03-01,4.7
+60,"Kurta Set",Accessories,Libas,Women,S,4218.00,1,Delhi,UPI,2026-03-02,4.8
+61,"Running Shoes","Indian Wear",Puma,Men,M,4355.00,2,Mumbai,Card,2026-03-03,4.9
+62,Jeans,Activewear,Levis,Women,L,4492.00,3,Lucknow,COD,2026-03-04,5.0
+63,T-Shirt,"Formal Wear",Roadster,Men,XL,4629.00,4,Bangalore,"Net Banking",2026-03-05,3.0
+64,Handbag,"Ethnic Wear",Lavie,Women,28,4766.00,1,Jaipur,UPI,2026-03-06,3.1
+65,Saree,Footwear,H&M,Men,30,4903.00,2,Bareilly,Card,2026-03-07,3.2
+66,Hoodie,"Western Wear",Nike,Women,S,539.00,3,Pune,COD,2026-03-08,3.3
+67,Sneakers,Topwear,"Mast & Harbour",Men,M,676.00,4,Hyderabad,"Net Banking",2026-03-09,3.4
+68,Dress,Accessories,Wrogn,Women,L,813.00,1,Chennai,UPI,2026-03-10,3.5
+69,Shirt,"Indian Wear",HRX,Men,XL,950.00,2,Kolkata,Card,2026-03-11,3.6
+70,"Kurta Set",Activewear,Libas,Women,28,1087.00,3,Agra,COD,2026-03-12,3.7
+71,"Running Shoes","Formal Wear",Puma,Men,30,1224.00,4,Noida,"Net Banking",2026-03-13,3.8
+72,Jeans,"Ethnic Wear",Levis,Women,S,1361.00,1,Gurgaon,UPI,2026-03-14,3.9
+73,T-Shirt,Footwear,Roadster,Men,M,1498.00,2,Ahmedabad,Card,2026-03-15,4.0
+74,Handbag,"Western Wear",Lavie,Women,L,1635.00,3,Chandigarh,COD,2026-03-16,4.1
+75,Saree,Topwear,H&M,Men,XL,1772.00,4,Delhi,"Net Banking",2026-03-17,4.2
+76,Hoodie,Accessories,Nike,Women,28,1909.00,1,Mumbai,UPI,2026-03-18,4.3
+77,Sneakers,"Indian Wear","Mast & Harbour",Men,30,2046.00,2,Lucknow,Card,2026-03-19,4.4
+78,Dress,Activewear,Wrogn,Women,S,2183.00,3,Bangalore,COD,2026-03-20,4.5
+79,Shirt,"Formal Wear",HRX,Men,M,2320.00,4,Jaipur,"Net Banking",2026-03-21,4.6
+80,"Kurta Set","Ethnic Wear",Libas,Women,L,2457.00,1,Bareilly,UPI,2026-03-22,4.7
+81,"Running Shoes",Footwear,Puma,Men,XL,2594.00,2,Pune,Card,2026-03-23,4.8
+82,Jeans,"Western Wear",Levis,Women,28,2731.00,3,Hyderabad,COD,2026-03-24,4.9
+83,T-Shirt,Topwear,Roadster,Men,30,2868.00,4,Chennai,"Net Banking",2026-03-25,5.0
+84,Handbag,Accessories,Lavie,Women,S,3005.00,1,Kolkata,UPI,2026-03-26,3.0
+85,Saree,"Indian Wear",H&M,Men,M,3142.00,2,Agra,Card,2026-03-27,3.1
+86,Hoodie,Activewear,Nike,Women,L,3279.00,3,Noida,COD,2026-03-28,3.2
+87,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,3416.00,4,Gurgaon,"Net Banking",2026-03-29,3.3
+88,Dress,"Ethnic Wear",Wrogn,Women,28,3553.00,1,Ahmedabad,UPI,2026-03-30,3.4
+89,Shirt,Footwear,HRX,Men,30,3690.00,2,Chandigarh,Card,2026-03-31,3.5
+90,"Kurta Set","Western Wear",Libas,Women,S,3827.00,3,Delhi,COD,2026-04-01,3.6
+91,"Running Shoes",Topwear,Puma,Men,M,3964.00,4,Mumbai,"Net Banking",2026-04-02,3.7
+92,Jeans,Accessories,Levis,Women,L,4101.00,1,Lucknow,UPI,2026-04-03,3.8
+93,T-Shirt,"Indian Wear",Roadster,Men,XL,4238.00,2,Bangalore,Card,2026-04-04,3.9
+94,Handbag,Activewear,Lavie,Women,28,4375.00,3,Jaipur,COD,2026-04-05,4.0
+95,Saree,"Formal Wear",H&M,Men,30,4512.00,4,Bareilly,"Net Banking",2026-04-06,4.1
+96,Hoodie,"Ethnic Wear",Nike,Women,S,4649.00,1,Pune,UPI,2026-04-07,4.2
+97,Sneakers,Footwear,"Mast & Harbour",Men,M,4786.00,2,Hyderabad,Card,2026-04-08,4.3
+98,Dress,"Western Wear",Wrogn,Women,L,4923.00,3,Chennai,COD,2026-04-09,4.4
+99,Shirt,Topwear,HRX,Men,XL,559.00,4,Kolkata,"Net Banking",2026-04-10,4.5
+100,"Kurta Set",Accessories,Libas,Women,28,696.00,1,Agra,UPI,2026-04-11,4.6
+101,"Running Shoes","Indian Wear",Puma,Men,30,833.00,2,Noida,Card,2026-04-12,4.7
+102,Jeans,Activewear,Levis,Women,S,970.00,3,Gurgaon,COD,2026-04-13,4.8
+103,T-Shirt,"Formal Wear",Roadster,Men,M,1107.00,4,Ahmedabad,"Net Banking",2026-04-14,4.9
+104,Handbag,"Ethnic Wear",Lavie,Women,L,1244.00,1,Chandigarh,UPI,2026-04-15,5.0
+105,Saree,Footwear,H&M,Men,XL,1381.00,2,Delhi,Card,2026-04-16,3.0
+106,Hoodie,"Western Wear",Nike,Women,28,1518.00,3,Mumbai,COD,2026-04-17,3.1
+107,Sneakers,Topwear,"Mast & Harbour",Men,30,1655.00,4,Lucknow,"Net Banking",2026-04-18,3.2
+108,Dress,Accessories,Wrogn,Women,S,1792.00,1,Bangalore,UPI,2026-04-19,3.3
+109,Shirt,"Indian Wear",HRX,Men,M,1929.00,2,Jaipur,Card,2026-04-20,3.4
+110,"Kurta Set",Activewear,Libas,Women,L,2066.00,3,Bareilly,COD,2026-04-21,3.5
+111,"Running Shoes","Formal Wear",Puma,Men,XL,2203.00,4,Pune,"Net Banking",2026-04-22,3.6
+112,Jeans,"Ethnic Wear",Levis,Women,28,2340.00,1,Hyderabad,UPI,2026-04-23,3.7
+113,T-Shirt,Footwear,Roadster,Men,30,2477.00,2,Chennai,Card,2026-04-24,3.8
+114,Handbag,"Western Wear",Lavie,Women,S,2614.00,3,Kolkata,COD,2026-04-25,3.9
+115,Saree,Topwear,H&M,Men,M,2751.00,4,Agra,"Net Banking",2026-04-26,4.0
+116,Hoodie,Accessories,Nike,Women,L,2888.00,1,Noida,UPI,2026-04-27,4.1
+117,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,3025.00,2,Gurgaon,Card,2026-04-28,4.2
+118,Dress,Activewear,Wrogn,Women,28,3162.00,3,Ahmedabad,COD,2026-04-29,4.3
+119,Shirt,"Formal Wear",HRX,Men,30,3299.00,4,Chandigarh,"Net Banking",2026-04-30,4.4
+120,"Kurta Set","Ethnic Wear",Libas,Women,S,3436.00,1,Delhi,UPI,2026-05-01,4.5
+121,"Running Shoes",Footwear,Puma,Men,M,3573.00,2,Mumbai,Card,2026-05-02,4.6
+122,Jeans,"Western Wear",Levis,Women,L,3710.00,3,Lucknow,COD,2026-05-03,4.7
+123,T-Shirt,Topwear,Roadster,Men,XL,3847.00,4,Bangalore,"Net Banking",2026-05-04,4.8
+124,Handbag,Accessories,Lavie,Women,28,3984.00,1,Jaipur,UPI,2026-05-05,4.9
+125,Saree,"Indian Wear",H&M,Men,30,4121.00,2,Bareilly,Card,2026-05-06,5.0
+126,Hoodie,Activewear,Nike,Women,S,4258.00,3,Pune,COD,2026-05-07,3.0
+127,Sneakers,"Formal Wear","Mast & Harbour",Men,M,4395.00,4,Hyderabad,"Net Banking",2026-05-08,3.1
+128,Dress,"Ethnic Wear",Wrogn,Women,L,4532.00,1,Chennai,UPI,2026-05-09,3.2
+129,Shirt,Footwear,HRX,Men,XL,4669.00,2,Kolkata,Card,2026-05-10,3.3
+130,"Kurta Set","Western Wear",Libas,Women,28,4806.00,3,Agra,COD,2026-05-11,3.4
+131,"Running Shoes",Topwear,Puma,Men,30,4943.00,4,Noida,"Net Banking",2026-05-12,3.5
+132,Jeans,Accessories,Levis,Women,S,579.00,1,Gurgaon,UPI,2026-05-13,3.6
+133,T-Shirt,"Indian Wear",Roadster,Men,M,716.00,2,Ahmedabad,Card,2026-05-14,3.7
+134,Handbag,Activewear,Lavie,Women,L,853.00,3,Chandigarh,COD,2026-05-15,3.8
+135,Saree,"Formal Wear",H&M,Men,XL,990.00,4,Delhi,"Net Banking",2026-05-16,3.9
+136,Hoodie,"Ethnic Wear",Nike,Women,28,1127.00,1,Mumbai,UPI,2026-05-17,4.0
+137,Sneakers,Footwear,"Mast & Harbour",Men,30,1264.00,2,Lucknow,Card,2026-05-18,4.1
+138,Dress,"Western Wear",Wrogn,Women,S,1401.00,3,Bangalore,COD,2026-05-19,4.2
+139,Shirt,Topwear,HRX,Men,M,1538.00,4,Jaipur,"Net Banking",2026-05-20,4.3
+140,"Kurta Set",Accessories,Libas,Women,L,1675.00,1,Bareilly,UPI,2026-05-21,4.4
+141,"Running Shoes","Indian Wear",Puma,Men,XL,1812.00,2,Pune,Card,2026-05-22,4.5
+142,Jeans,Activewear,Levis,Women,28,1949.00,3,Hyderabad,COD,2026-05-23,4.6
+143,T-Shirt,"Formal Wear",Roadster,Men,30,2086.00,4,Chennai,"Net Banking",2026-05-24,4.7
+144,Handbag,"Ethnic Wear",Lavie,Women,S,2223.00,1,Kolkata,UPI,2026-05-25,4.8
+145,Saree,Footwear,H&M,Men,M,2360.00,2,Agra,Card,2026-05-26,4.9
+146,Hoodie,"Western Wear",Nike,Women,L,2497.00,3,Noida,COD,2026-05-27,5.0
+147,Sneakers,Topwear,"Mast & Harbour",Men,XL,2634.00,4,Gurgaon,"Net Banking",2026-05-28,3.0
+148,Dress,Accessories,Wrogn,Women,28,2771.00,1,Ahmedabad,UPI,2026-05-29,3.1
+149,Shirt,"Indian Wear",HRX,Men,30,2908.00,2,Chandigarh,Card,2026-05-30,3.2
+150,"Kurta Set",Activewear,Libas,Women,S,3045.00,3,Delhi,COD,2026-05-31,3.3
+151,"Running Shoes","Formal Wear",Puma,Men,M,3182.00,4,Mumbai,"Net Banking",2026-06-01,3.4
+152,Jeans,"Ethnic Wear",Levis,Women,L,3319.00,1,Lucknow,UPI,2026-06-02,3.5
+153,T-Shirt,Footwear,Roadster,Men,XL,3456.00,2,Bangalore,Card,2026-06-03,3.6
+154,Handbag,"Western Wear",Lavie,Women,28,3593.00,3,Jaipur,COD,2026-06-04,3.7
+155,Saree,Topwear,H&M,Men,30,3730.00,4,Bareilly,"Net Banking",2026-06-05,3.8
+156,Hoodie,Accessories,Nike,Women,S,3867.00,1,Pune,UPI,2026-06-06,3.9
+157,Sneakers,"Indian Wear","Mast & Harbour",Men,M,4004.00,2,Hyderabad,Card,2026-06-07,4.0
+158,Dress,Activewear,Wrogn,Women,L,4141.00,3,Chennai,COD,2026-06-08,4.1
+159,Shirt,"Formal Wear",HRX,Men,XL,4278.00,4,Kolkata,"Net Banking",2026-06-09,4.2
+160,"Kurta Set","Ethnic Wear",Libas,Women,28,4415.00,1,Agra,UPI,2026-06-10,4.3
+161,"Running Shoes",Footwear,Puma,Men,30,4552.00,2,Noida,Card,2026-06-11,4.4
+162,Jeans,"Western Wear",Levis,Women,S,4689.00,3,Gurgaon,COD,2026-06-12,4.5
+163,T-Shirt,Topwear,Roadster,Men,M,4826.00,4,Ahmedabad,"Net Banking",2026-06-13,4.6
+164,Handbag,Accessories,Lavie,Women,L,4963.00,1,Chandigarh,UPI,2026-06-14,4.7
+165,Saree,"Indian Wear",H&M,Men,XL,599.00,2,Delhi,Card,2026-06-15,4.8
+166,Hoodie,Activewear,Nike,Women,28,736.00,3,Mumbai,COD,2026-06-16,4.9
+167,Sneakers,"Formal Wear","Mast & Harbour",Men,30,873.00,4,Lucknow,"Net Banking",2026-06-17,5.0
+168,Dress,"Ethnic Wear",Wrogn,Women,S,1010.00,1,Bangalore,UPI,2026-06-18,3.0
+169,Shirt,Footwear,HRX,Men,M,1147.00,2,Jaipur,Card,2026-06-19,3.1
+170,"Kurta Set","Western Wear",Libas,Women,L,1284.00,3,Bareilly,COD,2026-06-20,3.2
+171,"Running Shoes",Topwear,Puma,Men,XL,1421.00,4,Pune,"Net Banking",2026-06-21,3.3
+172,Jeans,Accessories,Levis,Women,28,1558.00,1,Hyderabad,UPI,2026-06-22,3.4
+173,T-Shirt,"Indian Wear",Roadster,Men,30,1695.00,2,Chennai,Card,2026-06-23,3.5
+174,Handbag,Activewear,Lavie,Women,S,1832.00,3,Kolkata,COD,2026-06-24,3.6
+175,Saree,"Formal Wear",H&M,Men,M,1969.00,4,Agra,"Net Banking",2026-06-25,3.7
+176,Hoodie,"Ethnic Wear",Nike,Women,L,2106.00,1,Noida,UPI,2026-06-26,3.8
+177,Sneakers,Footwear,"Mast & Harbour",Men,XL,2243.00,2,Gurgaon,Card,2026-06-27,3.9
+178,Dress,"Western Wear",Wrogn,Women,28,2380.00,3,Ahmedabad,COD,2026-06-28,4.0
+179,Shirt,Topwear,HRX,Men,30,2517.00,4,Chandigarh,"Net Banking",2026-06-29,4.1
+180,"Kurta Set",Accessories,Libas,Women,S,2654.00,1,Delhi,UPI,2026-06-30,4.2
+181,"Running Shoes","Indian Wear",Puma,Men,M,2791.00,2,Mumbai,Card,2026-07-01,4.3
+182,Jeans,Activewear,Levis,Women,L,2928.00,3,Lucknow,COD,2026-07-02,4.4
+183,T-Shirt,"Formal Wear",Roadster,Men,XL,3065.00,4,Bangalore,"Net Banking",2026-07-03,4.5
+184,Handbag,"Ethnic Wear",Lavie,Women,28,3202.00,1,Jaipur,UPI,2026-07-04,4.6
+185,Saree,Footwear,H&M,Men,30,3339.00,2,Bareilly,Card,2026-07-05,4.7
+186,Hoodie,"Western Wear",Nike,Women,S,3476.00,3,Pune,COD,2026-07-06,4.8
+187,Sneakers,Topwear,"Mast & Harbour",Men,M,3613.00,4,Hyderabad,"Net Banking",2026-07-07,4.9
+188,Dress,Accessories,Wrogn,Women,L,3750.00,1,Chennai,UPI,2026-07-08,5.0
+189,Shirt,"Indian Wear",HRX,Men,XL,3887.00,2,Kolkata,Card,2026-07-09,3.0
+190,"Kurta Set",Activewear,Libas,Women,28,4024.00,3,Agra,COD,2026-07-10,3.1
+191,"Running Shoes","Formal Wear",Puma,Men,30,4161.00,4,Noida,"Net Banking",2026-07-11,3.2
+192,Jeans,"Ethnic Wear",Levis,Women,S,4298.00,1,Gurgaon,UPI,2026-07-12,3.3
+193,T-Shirt,Footwear,Roadster,Men,M,4435.00,2,Ahmedabad,Card,2026-07-13,3.4
+194,Handbag,"Western Wear",Lavie,Women,L,4572.00,3,Chandigarh,COD,2026-07-14,3.5
+195,Saree,Topwear,H&M,Men,XL,4709.00,4,Delhi,"Net Banking",2026-07-15,3.6
+196,Hoodie,Accessories,Nike,Women,28,4846.00,1,Mumbai,UPI,2026-07-16,3.7
+197,Sneakers,"Indian Wear","Mast & Harbour",Men,30,4983.00,2,Lucknow,Card,2026-07-17,3.8
+198,Dress,Activewear,Wrogn,Women,S,619.00,3,Bangalore,COD,2026-07-18,3.9
+199,Shirt,"Formal Wear",HRX,Men,M,756.00,4,Jaipur,"Net Banking",2026-07-19,4.0
+200,"Kurta Set","Ethnic Wear",Libas,Women,L,893.00,1,Bareilly,UPI,2026-07-20,4.1
+201,"Running Shoes",Footwear,Puma,Men,XL,1030.00,2,Pune,Card,2026-07-21,4.2
+202,Jeans,"Western Wear",Levis,Women,28,1167.00,3,Hyderabad,COD,2026-07-22,4.3
+203,T-Shirt,Topwear,Roadster,Men,30,1304.00,4,Chennai,"Net Banking",2026-07-23,4.4
+204,Handbag,Accessories,Lavie,Women,S,1441.00,1,Kolkata,UPI,2026-07-24,4.5
+205,Saree,"Indian Wear",H&M,Men,M,1578.00,2,Agra,Card,2026-07-25,4.6
+206,Hoodie,Activewear,Nike,Women,L,1715.00,3,Noida,COD,2026-07-26,4.7
+207,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,1852.00,4,Gurgaon,"Net Banking",2026-07-27,4.8
+208,Dress,"Ethnic Wear",Wrogn,Women,28,1989.00,1,Ahmedabad,UPI,2026-07-28,4.9
+209,Shirt,Footwear,HRX,Men,30,2126.00,2,Chandigarh,Card,2026-07-29,5.0
+210,"Kurta Set","Western Wear",Libas,Women,S,2263.00,3,Delhi,COD,2026-07-30,3.0
+211,"Running Shoes",Topwear,Puma,Men,M,2400.00,4,Mumbai,"Net Banking",2026-07-31,3.1
+212,Jeans,Accessories,Levis,Women,L,2537.00,1,Lucknow,UPI,2026-08-01,3.2
+213,T-Shirt,"Indian Wear",Roadster,Men,XL,2674.00,2,Bangalore,Card,2026-08-02,3.3
+214,Handbag,Activewear,Lavie,Women,28,2811.00,3,Jaipur,COD,2026-08-03,3.4
+215,Saree,"Formal Wear",H&M,Men,30,2948.00,4,Bareilly,"Net Banking",2026-08-04,3.5
+216,Hoodie,"Ethnic Wear",Nike,Women,S,3085.00,1,Pune,UPI,2026-08-05,3.6
+217,Sneakers,Footwear,"Mast & Harbour",Men,M,3222.00,2,Hyderabad,Card,2026-08-06,3.7
+218,Dress,"Western Wear",Wrogn,Women,L,3359.00,3,Chennai,COD,2026-08-07,3.8
+219,Shirt,Topwear,HRX,Men,XL,3496.00,4,Kolkata,"Net Banking",2026-08-08,3.9
+220,"Kurta Set",Accessories,Libas,Women,28,3633.00,1,Agra,UPI,2026-08-09,4.0
+221,"Running Shoes","Indian Wear",Puma,Men,30,3770.00,2,Noida,Card,2026-08-10,4.1
+222,Jeans,Activewear,Levis,Women,S,3907.00,3,Gurgaon,COD,2026-08-11,4.2
+223,T-Shirt,"Formal Wear",Roadster,Men,M,4044.00,4,Ahmedabad,"Net Banking",2026-08-12,4.3
+224,Handbag,"Ethnic Wear",Lavie,Women,L,4181.00,1,Chandigarh,UPI,2026-08-13,4.4
+225,Saree,Footwear,H&M,Men,XL,4318.00,2,Delhi,Card,2026-08-14,4.5
+226,Hoodie,"Western Wear",Nike,Women,28,4455.00,3,Mumbai,COD,2026-08-15,4.6
+227,Sneakers,Topwear,"Mast & Harbour",Men,30,4592.00,4,Lucknow,"Net Banking",2026-08-16,4.7
+228,Dress,Accessories,Wrogn,Women,S,4729.00,1,Bangalore,UPI,2026-08-17,4.8
+229,Shirt,"Indian Wear",HRX,Men,M,4866.00,2,Jaipur,Card,2026-08-18,4.9
+230,"Kurta Set",Activewear,Libas,Women,L,502.00,3,Bareilly,COD,2026-08-19,5.0
+231,"Running Shoes","Formal Wear",Puma,Men,XL,639.00,4,Pune,"Net Banking",2026-08-20,3.0
+232,Jeans,"Ethnic Wear",Levis,Women,28,776.00,1,Hyderabad,UPI,2026-08-21,3.1
+233,T-Shirt,Footwear,Roadster,Men,30,913.00,2,Chennai,Card,2026-08-22,3.2
+234,Handbag,"Western Wear",Lavie,Women,S,1050.00,3,Kolkata,COD,2026-08-23,3.3
+235,Saree,Topwear,H&M,Men,M,1187.00,4,Agra,"Net Banking",2026-08-24,3.4
+236,Hoodie,Accessories,Nike,Women,L,1324.00,1,Noida,UPI,2026-08-25,3.5
+237,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,1461.00,2,Gurgaon,Card,2026-08-26,3.6
+238,Dress,Activewear,Wrogn,Women,28,1598.00,3,Ahmedabad,COD,2026-08-27,3.7
+239,Shirt,"Formal Wear",HRX,Men,30,1735.00,4,Chandigarh,"Net Banking",2026-08-28,3.8
+240,"Kurta Set","Ethnic Wear",Libas,Women,S,1872.00,1,Delhi,UPI,2026-08-29,3.9
+241,"Running Shoes",Footwear,Puma,Men,M,2009.00,2,Mumbai,Card,2026-08-30,4.0
+242,Jeans,"Western Wear",Levis,Women,L,2146.00,3,Lucknow,COD,2026-08-31,4.1
+243,T-Shirt,Topwear,Roadster,Men,XL,2283.00,4,Bangalore,"Net Banking",2026-09-01,4.2
+244,Handbag,Accessories,Lavie,Women,28,2420.00,1,Jaipur,UPI,2026-09-02,4.3
+245,Saree,"Indian Wear",H&M,Men,30,2557.00,2,Bareilly,Card,2026-09-03,4.4
+246,Hoodie,Activewear,Nike,Women,S,2694.00,3,Pune,COD,2026-09-04,4.5
+247,Sneakers,"Formal Wear","Mast & Harbour",Men,M,2831.00,4,Hyderabad,"Net Banking",2026-09-05,4.6
+248,Dress,"Ethnic Wear",Wrogn,Women,L,2968.00,1,Chennai,UPI,2026-09-06,4.7
+249,Shirt,Footwear,HRX,Men,XL,3105.00,2,Kolkata,Card,2026-09-07,4.8
+250,"Kurta Set","Western Wear",Libas,Women,28,3242.00,3,Agra,COD,2026-09-08,4.9
+251,"Running Shoes",Topwear,Puma,Men,30,3379.00,4,Noida,"Net Banking",2026-09-09,5.0
+252,Jeans,Accessories,Levis,Women,S,3516.00,1,Gurgaon,UPI,2026-09-10,3.0
+253,T-Shirt,"Indian Wear",Roadster,Men,M,3653.00,2,Ahmedabad,Card,2026-09-11,3.1
+254,Handbag,Activewear,Lavie,Women,L,3790.00,3,Chandigarh,COD,2026-09-12,3.2
+255,Saree,"Formal Wear",H&M,Men,XL,3927.00,4,Delhi,"Net Banking",2026-09-13,3.3
+256,Hoodie,"Ethnic Wear",Nike,Women,28,4064.00,1,Mumbai,UPI,2026-09-14,3.4
+257,Sneakers,Footwear,"Mast & Harbour",Men,30,4201.00,2,Lucknow,Card,2026-09-15,3.5
+258,Dress,"Western Wear",Wrogn,Women,S,4338.00,3,Bangalore,COD,2026-09-16,3.6
+259,Shirt,Topwear,HRX,Men,M,4475.00,4,Jaipur,"Net Banking",2026-09-17,3.7
+260,"Kurta Set",Accessories,Libas,Women,L,4612.00,1,Bareilly,UPI,2026-09-18,3.8
+261,"Running Shoes","Indian Wear",Puma,Men,XL,4749.00,2,Pune,Card,2026-09-19,3.9
+262,Jeans,Activewear,Levis,Women,28,4886.00,3,Hyderabad,COD,2026-09-20,4.0
+263,T-Shirt,"Formal Wear",Roadster,Men,30,522.00,4,Chennai,"Net Banking",2026-09-21,4.1
+264,Handbag,"Ethnic Wear",Lavie,Women,S,659.00,1,Kolkata,UPI,2026-09-22,4.2
+265,Saree,Footwear,H&M,Men,M,796.00,2,Agra,Card,2026-09-23,4.3
+266,Hoodie,"Western Wear",Nike,Women,L,933.00,3,Noida,COD,2026-09-24,4.4
+267,Sneakers,Topwear,"Mast & Harbour",Men,XL,1070.00,4,Gurgaon,"Net Banking",2026-09-25,4.5
+268,Dress,Accessories,Wrogn,Women,28,1207.00,1,Ahmedabad,UPI,2026-09-26,4.6
+269,Shirt,"Indian Wear",HRX,Men,30,1344.00,2,Chandigarh,Card,2026-09-27,4.7
+270,"Kurta Set",Activewear,Libas,Women,S,1481.00,3,Delhi,COD,2026-09-28,4.8
+271,"Running Shoes","Formal Wear",Puma,Men,M,1618.00,4,Mumbai,"Net Banking",2026-09-29,4.9
+272,Jeans,"Ethnic Wear",Levis,Women,L,1755.00,1,Lucknow,UPI,2026-09-30,5.0
+273,T-Shirt,Footwear,Roadster,Men,XL,1892.00,2,Bangalore,Card,2026-10-01,3.0
+274,Handbag,"Western Wear",Lavie,Women,28,2029.00,3,Jaipur,COD,2026-10-02,3.1
+275,Saree,Topwear,H&M,Men,30,2166.00,4,Bareilly,"Net Banking",2026-10-03,3.2
+276,Hoodie,Accessories,Nike,Women,S,2303.00,1,Pune,UPI,2026-10-04,3.3
+277,Sneakers,"Indian Wear","Mast & Harbour",Men,M,2440.00,2,Hyderabad,Card,2026-10-05,3.4
+278,Dress,Activewear,Wrogn,Women,L,2577.00,3,Chennai,COD,2026-10-06,3.5
+279,Shirt,"Formal Wear",HRX,Men,XL,2714.00,4,Kolkata,"Net Banking",2026-10-07,3.6
+280,"Kurta Set","Ethnic Wear",Libas,Women,28,2851.00,1,Agra,UPI,2026-10-08,3.7
+281,"Running Shoes",Footwear,Puma,Men,30,2988.00,2,Noida,Card,2026-10-09,3.8
+282,Jeans,"Western Wear",Levis,Women,S,3125.00,3,Gurgaon,COD,2026-10-10,3.9
+283,T-Shirt,Topwear,Roadster,Men,M,3262.00,4,Ahmedabad,"Net Banking",2026-10-11,4.0
+284,Handbag,Accessories,Lavie,Women,L,3399.00,1,Chandigarh,UPI,2026-10-12,4.1
+285,Saree,"Indian Wear",H&M,Men,XL,3536.00,2,Delhi,Card,2026-10-13,4.2
+286,Hoodie,Activewear,Nike,Women,28,3673.00,3,Mumbai,COD,2026-10-14,4.3
+287,Sneakers,"Formal Wear","Mast & Harbour",Men,30,3810.00,4,Lucknow,"Net Banking",2026-10-15,4.4
+288,Dress,"Ethnic Wear",Wrogn,Women,S,3947.00,1,Bangalore,UPI,2026-10-16,4.5
+289,Shirt,Footwear,HRX,Men,M,4084.00,2,Jaipur,Card,2026-10-17,4.6
+290,"Kurta Set","Western Wear",Libas,Women,L,4221.00,3,Bareilly,COD,2026-10-18,4.7
+291,"Running Shoes",Topwear,Puma,Men,XL,4358.00,4,Pune,"Net Banking",2026-10-19,4.8
+292,Jeans,Accessories,Levis,Women,28,4495.00,1,Hyderabad,UPI,2026-10-20,4.9
+293,T-Shirt,"Indian Wear",Roadster,Men,30,4632.00,2,Chennai,Card,2026-10-21,5.0
+294,Handbag,Activewear,Lavie,Women,S,4769.00,3,Kolkata,COD,2026-10-22,3.0
+295,Saree,"Formal Wear",H&M,Men,M,4906.00,4,Agra,"Net Banking",2026-10-23,3.1
+296,Hoodie,"Ethnic Wear",Nike,Women,L,542.00,1,Noida,UPI,2026-10-24,3.2
+297,Sneakers,Footwear,"Mast & Harbour",Men,XL,679.00,2,Gurgaon,Card,2026-10-25,3.3
+298,Dress,"Western Wear",Wrogn,Women,28,816.00,3,Ahmedabad,COD,2026-10-26,3.4
+299,Shirt,Topwear,HRX,Men,30,953.00,4,Chandigarh,"Net Banking",2026-10-27,3.5
+300,"Kurta Set",Accessories,Libas,Women,S,1090.00,1,Delhi,UPI,2026-10-28,3.6
+301,"Running Shoes","Indian Wear",Puma,Men,M,1227.00,2,Mumbai,Card,2026-10-29,3.7
+302,Jeans,Activewear,Levis,Women,L,1364.00,3,Lucknow,COD,2026-10-30,3.8
+303,T-Shirt,"Formal Wear",Roadster,Men,XL,1501.00,4,Bangalore,"Net Banking",2026-10-31,3.9
+304,Handbag,"Ethnic Wear",Lavie,Women,28,1638.00,1,Jaipur,UPI,2026-11-01,4.0
+305,Saree,Footwear,H&M,Men,30,1775.00,2,Bareilly,Card,2026-11-02,4.1
+306,Hoodie,"Western Wear",Nike,Women,S,1912.00,3,Pune,COD,2026-11-03,4.2
+307,Sneakers,Topwear,"Mast & Harbour",Men,M,2049.00,4,Hyderabad,"Net Banking",2026-11-04,4.3
+308,Dress,Accessories,Wrogn,Women,L,2186.00,1,Chennai,UPI,2026-11-05,4.4
+309,Shirt,"Indian Wear",HRX,Men,XL,2323.00,2,Kolkata,Card,2026-11-06,4.5
+310,"Kurta Set",Activewear,Libas,Women,28,2460.00,3,Agra,COD,2026-11-07,4.6
+311,"Running Shoes","Formal Wear",Puma,Men,30,2597.00,4,Noida,"Net Banking",2026-11-08,4.7
+312,Jeans,"Ethnic Wear",Levis,Women,S,2734.00,1,Gurgaon,UPI,2026-11-09,4.8
+313,T-Shirt,Footwear,Roadster,Men,M,2871.00,2,Ahmedabad,Card,2026-11-10,4.9
+314,Handbag,"Western Wear",Lavie,Women,L,3008.00,3,Chandigarh,COD,2026-11-11,5.0
+315,Saree,Topwear,H&M,Men,XL,3145.00,4,Delhi,"Net Banking",2026-11-12,3.0
+316,Hoodie,Accessories,Nike,Women,28,3282.00,1,Mumbai,UPI,2026-11-13,3.1
+317,Sneakers,"Indian Wear","Mast & Harbour",Men,30,3419.00,2,Lucknow,Card,2026-11-14,3.2
+318,Dress,Activewear,Wrogn,Women,S,3556.00,3,Bangalore,COD,2026-11-15,3.3
+319,Shirt,"Formal Wear",HRX,Men,M,3693.00,4,Jaipur,"Net Banking",2026-11-16,3.4
+320,"Kurta Set","Ethnic Wear",Libas,Women,L,3830.00,1,Bareilly,UPI,2026-11-17,3.5
+321,"Running Shoes",Footwear,Puma,Men,XL,3967.00,2,Pune,Card,2026-11-18,3.6
+322,Jeans,"Western Wear",Levis,Women,28,4104.00,3,Hyderabad,COD,2026-11-19,3.7
+323,T-Shirt,Topwear,Roadster,Men,30,4241.00,4,Chennai,"Net Banking",2026-11-20,3.8
+324,Handbag,Accessories,Lavie,Women,S,4378.00,1,Kolkata,UPI,2026-11-21,3.9
+325,Saree,"Indian Wear",H&M,Men,M,4515.00,2,Agra,Card,2026-11-22,4.0
+326,Hoodie,Activewear,Nike,Women,L,4652.00,3,Noida,COD,2026-11-23,4.1
+327,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,4789.00,4,Gurgaon,"Net Banking",2026-11-24,4.2
+328,Dress,"Ethnic Wear",Wrogn,Women,28,4926.00,1,Ahmedabad,UPI,2026-11-25,4.3
+329,Shirt,Footwear,HRX,Men,30,562.00,2,Chandigarh,Card,2026-11-26,4.4
+330,"Kurta Set","Western Wear",Libas,Women,S,699.00,3,Delhi,COD,2026-11-27,4.5
+331,"Running Shoes",Topwear,Puma,Men,M,836.00,4,Mumbai,"Net Banking",2026-11-28,4.6
+332,Jeans,Accessories,Levis,Women,L,973.00,1,Lucknow,UPI,2026-11-29,4.7
+333,T-Shirt,"Indian Wear",Roadster,Men,XL,1110.00,2,Bangalore,Card,2026-11-30,4.8
+334,Handbag,Activewear,Lavie,Women,28,1247.00,3,Jaipur,COD,2026-12-01,4.9
+335,Saree,"Formal Wear",H&M,Men,30,1384.00,4,Bareilly,"Net Banking",2026-12-02,5.0
+336,Hoodie,"Ethnic Wear",Nike,Women,S,1521.00,1,Pune,UPI,2026-12-03,3.0
+337,Sneakers,Footwear,"Mast & Harbour",Men,M,1658.00,2,Hyderabad,Card,2026-12-04,3.1
+338,Dress,"Western Wear",Wrogn,Women,L,1795.00,3,Chennai,COD,2026-12-05,3.2
+339,Shirt,Topwear,HRX,Men,XL,1932.00,4,Kolkata,"Net Banking",2026-12-06,3.3
+340,"Kurta Set",Accessories,Libas,Women,28,2069.00,1,Agra,UPI,2026-12-07,3.4
+341,"Running Shoes","Indian Wear",Puma,Men,30,2206.00,2,Noida,Card,2026-12-08,3.5
+342,Jeans,Activewear,Levis,Women,S,2343.00,3,Gurgaon,COD,2026-12-09,3.6
+343,T-Shirt,"Formal Wear",Roadster,Men,M,2480.00,4,Ahmedabad,"Net Banking",2026-12-10,3.7
+344,Handbag,"Ethnic Wear",Lavie,Women,L,2617.00,1,Chandigarh,UPI,2026-12-11,3.8
+345,Saree,Footwear,H&M,Men,XL,2754.00,2,Delhi,Card,2026-12-12,3.9
+346,Hoodie,"Western Wear",Nike,Women,28,2891.00,3,Mumbai,COD,2026-12-13,4.0
+347,Sneakers,Topwear,"Mast & Harbour",Men,30,3028.00,4,Lucknow,"Net Banking",2026-12-14,4.1
+348,Dress,Accessories,Wrogn,Women,S,3165.00,1,Bangalore,UPI,2026-12-15,4.2
+349,Shirt,"Indian Wear",HRX,Men,M,3302.00,2,Jaipur,Card,2026-12-16,4.3
+350,"Kurta Set",Activewear,Libas,Women,L,3439.00,3,Bareilly,COD,2026-12-17,4.4
+351,"Running Shoes","Formal Wear",Puma,Men,XL,3576.00,4,Pune,"Net Banking",2026-12-18,4.5
+352,Jeans,"Ethnic Wear",Levis,Women,28,3713.00,1,Hyderabad,UPI,2026-12-19,4.6
+353,T-Shirt,Footwear,Roadster,Men,30,3850.00,2,Chennai,Card,2026-12-20,4.7
+354,Handbag,"Western Wear",Lavie,Women,S,3987.00,3,Kolkata,COD,2026-12-21,4.8
+355,Saree,Topwear,H&M,Men,M,4124.00,4,Agra,"Net Banking",2026-12-22,4.9
+356,Hoodie,Accessories,Nike,Women,L,4261.00,1,Noida,UPI,2026-12-23,5.0
+357,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,4398.00,2,Gurgaon,Card,2026-12-24,3.0
+358,Dress,Activewear,Wrogn,Women,28,4535.00,3,Ahmedabad,COD,2026-12-25,3.1
+359,Shirt,"Formal Wear",HRX,Men,30,4672.00,4,Chandigarh,"Net Banking",2026-12-26,3.2
+360,"Kurta Set","Ethnic Wear",Libas,Women,S,4809.00,1,Delhi,UPI,2026-12-27,3.3
+361,"Running Shoes",Footwear,Puma,Men,M,4946.00,2,Mumbai,Card,2026-12-28,3.4
+362,Jeans,"Western Wear",Levis,Women,L,582.00,3,Lucknow,COD,2026-12-29,3.5
+363,T-Shirt,Topwear,Roadster,Men,XL,719.00,4,Bangalore,"Net Banking",2026-12-30,3.6
+364,Handbag,Accessories,Lavie,Women,28,856.00,1,Jaipur,UPI,2026-12-31,3.7
+365,Saree,"Indian Wear",H&M,Men,30,993.00,2,Bareilly,Card,2026-01-01,3.8
+366,Hoodie,Activewear,Nike,Women,S,1130.00,3,Pune,COD,2026-01-02,3.9
+367,Sneakers,"Formal Wear","Mast & Harbour",Men,M,1267.00,4,Hyderabad,"Net Banking",2026-01-03,4.0
+368,Dress,"Ethnic Wear",Wrogn,Women,L,1404.00,1,Chennai,UPI,2026-01-04,4.1
+369,Shirt,Footwear,HRX,Men,XL,1541.00,2,Kolkata,Card,2026-01-05,4.2
+370,"Kurta Set","Western Wear",Libas,Women,28,1678.00,3,Agra,COD,2026-01-06,4.3
+371,"Running Shoes",Topwear,Puma,Men,30,1815.00,4,Noida,"Net Banking",2026-01-07,4.4
+372,Jeans,Accessories,Levis,Women,S,1952.00,1,Gurgaon,UPI,2026-01-08,4.5
+373,T-Shirt,"Indian Wear",Roadster,Men,M,2089.00,2,Ahmedabad,Card,2026-01-09,4.6
+374,Handbag,Activewear,Lavie,Women,L,2226.00,3,Chandigarh,COD,2026-01-10,4.7
+375,Saree,"Formal Wear",H&M,Men,XL,2363.00,4,Delhi,"Net Banking",2026-01-11,4.8
+376,Hoodie,"Ethnic Wear",Nike,Women,28,2500.00,1,Mumbai,UPI,2026-01-12,4.9
+377,Sneakers,Footwear,"Mast & Harbour",Men,30,2637.00,2,Lucknow,Card,2026-01-13,5.0
+378,Dress,"Western Wear",Wrogn,Women,S,2774.00,3,Bangalore,COD,2026-01-14,3.0
+379,Shirt,Topwear,HRX,Men,M,2911.00,4,Jaipur,"Net Banking",2026-01-15,3.1
+380,"Kurta Set",Accessories,Libas,Women,L,3048.00,1,Bareilly,UPI,2026-01-16,3.2
+381,"Running Shoes","Indian Wear",Puma,Men,XL,3185.00,2,Pune,Card,2026-01-17,3.3
+382,Jeans,Activewear,Levis,Women,28,3322.00,3,Hyderabad,COD,2026-01-18,3.4
+383,T-Shirt,"Formal Wear",Roadster,Men,30,3459.00,4,Chennai,"Net Banking",2026-01-19,3.5
+384,Handbag,"Ethnic Wear",Lavie,Women,S,3596.00,1,Kolkata,UPI,2026-01-20,3.6
+385,Saree,Footwear,H&M,Men,M,3733.00,2,Agra,Card,2026-01-21,3.7
+386,Hoodie,"Western Wear",Nike,Women,L,3870.00,3,Noida,COD,2026-01-22,3.8
+387,Sneakers,Topwear,"Mast & Harbour",Men,XL,4007.00,4,Gurgaon,"Net Banking",2026-01-23,3.9
+388,Dress,Accessories,Wrogn,Women,28,4144.00,1,Ahmedabad,UPI,2026-01-24,4.0
+389,Shirt,"Indian Wear",HRX,Men,30,4281.00,2,Chandigarh,Card,2026-01-25,4.1
+390,"Kurta Set",Activewear,Libas,Women,S,4418.00,3,Delhi,COD,2026-01-26,4.2
+391,"Running Shoes","Formal Wear",Puma,Men,M,4555.00,4,Mumbai,"Net Banking",2026-01-27,4.3
+392,Jeans,"Ethnic Wear",Levis,Women,L,4692.00,1,Lucknow,UPI,2026-01-28,4.4
+393,T-Shirt,Footwear,Roadster,Men,XL,4829.00,2,Bangalore,Card,2026-01-29,4.5
+394,Handbag,"Western Wear",Lavie,Women,28,4966.00,3,Jaipur,COD,2026-01-30,4.6
+395,Saree,Topwear,H&M,Men,30,602.00,4,Bareilly,"Net Banking",2026-01-31,4.7
+396,Hoodie,Accessories,Nike,Women,S,739.00,1,Pune,UPI,2026-02-01,4.8
+397,Sneakers,"Indian Wear","Mast & Harbour",Men,M,876.00,2,Hyderabad,Card,2026-02-02,4.9
+398,Dress,Activewear,Wrogn,Women,L,1013.00,3,Chennai,COD,2026-02-03,5.0
+399,Shirt,"Formal Wear",HRX,Men,XL,1150.00,4,Kolkata,"Net Banking",2026-02-04,3.0
+400,"Kurta Set","Ethnic Wear",Libas,Women,28,1287.00,1,Agra,UPI,2026-02-05,3.1
+401,"Running Shoes",Footwear,Puma,Men,30,1424.00,2,Noida,Card,2026-02-06,3.2
+402,Jeans,"Western Wear",Levis,Women,S,1561.00,3,Gurgaon,COD,2026-02-07,3.3
+403,T-Shirt,Topwear,Roadster,Men,M,1698.00,4,Ahmedabad,"Net Banking",2026-02-08,3.4
+404,Handbag,Accessories,Lavie,Women,L,1835.00,1,Chandigarh,UPI,2026-02-09,3.5
+405,Saree,"Indian Wear",H&M,Men,XL,1972.00,2,Delhi,Card,2026-02-10,3.6
+406,Hoodie,Activewear,Nike,Women,28,2109.00,3,Mumbai,COD,2026-02-11,3.7
+407,Sneakers,"Formal Wear","Mast & Harbour",Men,30,2246.00,4,Lucknow,"Net Banking",2026-02-12,3.8
+408,Dress,"Ethnic Wear",Wrogn,Women,S,2383.00,1,Bangalore,UPI,2026-02-13,3.9
+409,Shirt,Footwear,HRX,Men,M,2520.00,2,Jaipur,Card,2026-02-14,4.0
+410,"Kurta Set","Western Wear",Libas,Women,L,2657.00,3,Bareilly,COD,2026-02-15,4.1
+411,"Running Shoes",Topwear,Puma,Men,XL,2794.00,4,Pune,"Net Banking",2026-02-16,4.2
+412,Jeans,Accessories,Levis,Women,28,2931.00,1,Hyderabad,UPI,2026-02-17,4.3
+413,T-Shirt,"Indian Wear",Roadster,Men,30,3068.00,2,Chennai,Card,2026-02-18,4.4
+414,Handbag,Activewear,Lavie,Women,S,3205.00,3,Kolkata,COD,2026-02-19,4.5
+415,Saree,"Formal Wear",H&M,Men,M,3342.00,4,Agra,"Net Banking",2026-02-20,4.6
+416,Hoodie,"Ethnic Wear",Nike,Women,L,3479.00,1,Noida,UPI,2026-02-21,4.7
+417,Sneakers,Footwear,"Mast & Harbour",Men,XL,3616.00,2,Gurgaon,Card,2026-02-22,4.8
+418,Dress,"Western Wear",Wrogn,Women,28,3753.00,3,Ahmedabad,COD,2026-02-23,4.9
+419,Shirt,Topwear,HRX,Men,30,3890.00,4,Chandigarh,"Net Banking",2026-02-24,5.0
+420,"Kurta Set",Accessories,Libas,Women,S,4027.00,1,Delhi,UPI,2026-02-25,3.0
+421,"Running Shoes","Indian Wear",Puma,Men,M,4164.00,2,Mumbai,Card,2026-02-26,3.1
+422,Jeans,Activewear,Levis,Women,L,4301.00,3,Lucknow,COD,2026-02-27,3.2
+423,T-Shirt,"Formal Wear",Roadster,Men,XL,4438.00,4,Bangalore,"Net Banking",2026-02-28,3.3
+424,Handbag,"Ethnic Wear",Lavie,Women,28,4575.00,1,Jaipur,UPI,2026-03-01,3.4
+425,Saree,Footwear,H&M,Men,30,4712.00,2,Bareilly,Card,2026-03-02,3.5
+426,Hoodie,"Western Wear",Nike,Women,S,4849.00,3,Pune,COD,2026-03-03,3.6
+427,Sneakers,Topwear,"Mast & Harbour",Men,M,4986.00,4,Hyderabad,"Net Banking",2026-03-04,3.7
+428,Dress,Accessories,Wrogn,Women,L,622.00,1,Chennai,UPI,2026-03-05,3.8
+429,Shirt,"Indian Wear",HRX,Men,XL,759.00,2,Kolkata,Card,2026-03-06,3.9
+430,"Kurta Set",Activewear,Libas,Women,28,896.00,3,Agra,COD,2026-03-07,4.0
+431,"Running Shoes","Formal Wear",Puma,Men,30,1033.00,4,Noida,"Net Banking",2026-03-08,4.1
+432,Jeans,"Ethnic Wear",Levis,Women,S,1170.00,1,Gurgaon,UPI,2026-03-09,4.2
+433,T-Shirt,Footwear,Roadster,Men,M,1307.00,2,Ahmedabad,Card,2026-03-10,4.3
+434,Handbag,"Western Wear",Lavie,Women,L,1444.00,3,Chandigarh,COD,2026-03-11,4.4
+435,Saree,Topwear,H&M,Men,XL,1581.00,4,Delhi,"Net Banking",2026-03-12,4.5
+436,Hoodie,Accessories,Nike,Women,28,1718.00,1,Mumbai,UPI,2026-03-13,4.6
+437,Sneakers,"Indian Wear","Mast & Harbour",Men,30,1855.00,2,Lucknow,Card,2026-03-14,4.7
+438,Dress,Activewear,Wrogn,Women,S,1992.00,3,Bangalore,COD,2026-03-15,4.8
+439,Shirt,"Formal Wear",HRX,Men,M,2129.00,4,Jaipur,"Net Banking",2026-03-16,4.9
+440,"Kurta Set","Ethnic Wear",Libas,Women,L,2266.00,1,Bareilly,UPI,2026-03-17,5.0
+441,"Running Shoes",Footwear,Puma,Men,XL,2403.00,2,Pune,Card,2026-03-18,3.0
+442,Jeans,"Western Wear",Levis,Women,28,2540.00,3,Hyderabad,COD,2026-03-19,3.1
+443,T-Shirt,Topwear,Roadster,Men,30,2677.00,4,Chennai,"Net Banking",2026-03-20,3.2
+444,Handbag,Accessories,Lavie,Women,S,2814.00,1,Kolkata,UPI,2026-03-21,3.3
+445,Saree,"Indian Wear",H&M,Men,M,2951.00,2,Agra,Card,2026-03-22,3.4
+446,Hoodie,Activewear,Nike,Women,L,3088.00,3,Noida,COD,2026-03-23,3.5
+447,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,3225.00,4,Gurgaon,"Net Banking",2026-03-24,3.6
+448,Dress,"Ethnic Wear",Wrogn,Women,28,3362.00,1,Ahmedabad,UPI,2026-03-25,3.7
+449,Shirt,Footwear,HRX,Men,30,3499.00,2,Chandigarh,Card,2026-03-26,3.8
+450,"Kurta Set","Western Wear",Libas,Women,S,3636.00,3,Delhi,COD,2026-03-27,3.9
+451,"Running Shoes",Topwear,Puma,Men,M,3773.00,4,Mumbai,"Net Banking",2026-03-28,4.0
+452,Jeans,Accessories,Levis,Women,L,3910.00,1,Lucknow,UPI,2026-03-29,4.1
+453,T-Shirt,"Indian Wear",Roadster,Men,XL,4047.00,2,Bangalore,Card,2026-03-30,4.2
+454,Handbag,Activewear,Lavie,Women,28,4184.00,3,Jaipur,COD,2026-03-31,4.3
+455,Saree,"Formal Wear",H&M,Men,30,4321.00,4,Bareilly,"Net Banking",2026-04-01,4.4
+456,Hoodie,"Ethnic Wear",Nike,Women,S,4458.00,1,Pune,UPI,2026-04-02,4.5
+457,Sneakers,Footwear,"Mast & Harbour",Men,M,4595.00,2,Hyderabad,Card,2026-04-03,4.6
+458,Dress,"Western Wear",Wrogn,Women,L,4732.00,3,Chennai,COD,2026-04-04,4.7
+459,Shirt,Topwear,HRX,Men,XL,4869.00,4,Kolkata,"Net Banking",2026-04-05,4.8
+460,"Kurta Set",Accessories,Libas,Women,28,505.00,1,Agra,UPI,2026-04-06,4.9
+461,"Running Shoes","Indian Wear",Puma,Men,30,642.00,2,Noida,Card,2026-04-07,5.0
+462,Jeans,Activewear,Levis,Women,S,779.00,3,Gurgaon,COD,2026-04-08,3.0
+463,T-Shirt,"Formal Wear",Roadster,Men,M,916.00,4,Ahmedabad,"Net Banking",2026-04-09,3.1
+464,Handbag,"Ethnic Wear",Lavie,Women,L,1053.00,1,Chandigarh,UPI,2026-04-10,3.2
+465,Saree,Footwear,H&M,Men,XL,1190.00,2,Delhi,Card,2026-04-11,3.3
+466,Hoodie,"Western Wear",Nike,Women,28,1327.00,3,Mumbai,COD,2026-04-12,3.4
+467,Sneakers,Topwear,"Mast & Harbour",Men,30,1464.00,4,Lucknow,"Net Banking",2026-04-13,3.5
+468,Dress,Accessories,Wrogn,Women,S,1601.00,1,Bangalore,UPI,2026-04-14,3.6
+469,Shirt,"Indian Wear",HRX,Men,M,1738.00,2,Jaipur,Card,2026-04-15,3.7
+470,"Kurta Set",Activewear,Libas,Women,L,1875.00,3,Bareilly,COD,2026-04-16,3.8
+471,"Running Shoes","Formal Wear",Puma,Men,XL,2012.00,4,Pune,"Net Banking",2026-04-17,3.9
+472,Jeans,"Ethnic Wear",Levis,Women,28,2149.00,1,Hyderabad,UPI,2026-04-18,4.0
+473,T-Shirt,Footwear,Roadster,Men,30,2286.00,2,Chennai,Card,2026-04-19,4.1
+474,Handbag,"Western Wear",Lavie,Women,S,2423.00,3,Kolkata,COD,2026-04-20,4.2
+475,Saree,Topwear,H&M,Men,M,2560.00,4,Agra,"Net Banking",2026-04-21,4.3
+476,Hoodie,Accessories,Nike,Women,L,2697.00,1,Noida,UPI,2026-04-22,4.4
+477,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,2834.00,2,Gurgaon,Card,2026-04-23,4.5
+478,Dress,Activewear,Wrogn,Women,28,2971.00,3,Ahmedabad,COD,2026-04-24,4.6
+479,Shirt,"Formal Wear",HRX,Men,30,3108.00,4,Chandigarh,"Net Banking",2026-04-25,4.7
+480,"Kurta Set","Ethnic Wear",Libas,Women,S,3245.00,1,Delhi,UPI,2026-04-26,4.8
+481,"Running Shoes",Footwear,Puma,Men,M,3382.00,2,Mumbai,Card,2026-04-27,4.9
+482,Jeans,"Western Wear",Levis,Women,L,3519.00,3,Lucknow,COD,2026-04-28,5.0
+483,T-Shirt,Topwear,Roadster,Men,XL,3656.00,4,Bangalore,"Net Banking",2026-04-29,3.0
+484,Handbag,Accessories,Lavie,Women,28,3793.00,1,Jaipur,UPI,2026-04-30,3.1
+485,Saree,"Indian Wear",H&M,Men,30,3930.00,2,Bareilly,Card,2026-05-01,3.2
+486,Hoodie,Activewear,Nike,Women,S,4067.00,3,Pune,COD,2026-05-02,3.3
+487,Sneakers,"Formal Wear","Mast & Harbour",Men,M,4204.00,4,Hyderabad,"Net Banking",2026-05-03,3.4
+488,Dress,"Ethnic Wear",Wrogn,Women,L,4341.00,1,Chennai,UPI,2026-05-04,3.5
+489,Shirt,Footwear,HRX,Men,XL,4478.00,2,Kolkata,Card,2026-05-05,3.6
+490,"Kurta Set","Western Wear",Libas,Women,28,4615.00,3,Agra,COD,2026-05-06,3.7
+491,"Running Shoes",Topwear,Puma,Men,30,4752.00,4,Noida,"Net Banking",2026-05-07,3.8
+492,Jeans,Accessories,Levis,Women,S,4889.00,1,Gurgaon,UPI,2026-05-08,3.9
+493,T-Shirt,"Indian Wear",Roadster,Men,M,525.00,2,Ahmedabad,Card,2026-05-09,4.0
+494,Handbag,Activewear,Lavie,Women,L,662.00,3,Chandigarh,COD,2026-05-10,4.1
+495,Saree,"Formal Wear",H&M,Men,XL,799.00,4,Delhi,"Net Banking",2026-05-11,4.2
+496,Hoodie,"Ethnic Wear",Nike,Women,28,936.00,1,Mumbai,UPI,2026-05-12,4.3
+497,Sneakers,Footwear,"Mast & Harbour",Men,30,1073.00,2,Lucknow,Card,2026-05-13,4.4
+498,Dress,"Western Wear",Wrogn,Women,S,1210.00,3,Bangalore,COD,2026-05-14,4.5
+499,Shirt,Topwear,HRX,Men,M,1347.00,4,Jaipur,"Net Banking",2026-05-15,4.6
+500,"Kurta Set",Accessories,Libas,Women,L,1484.00,1,Bareilly,UPI,2026-05-16,4.7
+501,"Running Shoes","Indian Wear",Puma,Men,XL,1621.00,2,Pune,Card,2026-05-17,4.8
+502,Jeans,Activewear,Levis,Women,28,1758.00,3,Hyderabad,COD,2026-05-18,4.9
+503,T-Shirt,"Formal Wear",Roadster,Men,30,1895.00,4,Chennai,"Net Banking",2026-05-19,5.0
+504,Handbag,"Ethnic Wear",Lavie,Women,S,2032.00,1,Kolkata,UPI,2026-05-20,3.0
+505,Saree,Footwear,H&M,Men,M,2169.00,2,Agra,Card,2026-05-21,3.1
+506,Hoodie,"Western Wear",Nike,Women,L,2306.00,3,Noida,COD,2026-05-22,3.2
+507,Sneakers,Topwear,"Mast & Harbour",Men,XL,2443.00,4,Gurgaon,"Net Banking",2026-05-23,3.3
+508,Dress,Accessories,Wrogn,Women,28,2580.00,1,Ahmedabad,UPI,2026-05-24,3.4
+509,Shirt,"Indian Wear",HRX,Men,30,2717.00,2,Chandigarh,Card,2026-05-25,3.5
+510,"Kurta Set",Activewear,Libas,Women,S,2854.00,3,Delhi,COD,2026-05-26,3.6
+511,"Running Shoes","Formal Wear",Puma,Men,M,2991.00,4,Mumbai,"Net Banking",2026-05-27,3.7
+512,Jeans,"Ethnic Wear",Levis,Women,L,3128.00,1,Lucknow,UPI,2026-05-28,3.8
+513,T-Shirt,Footwear,Roadster,Men,XL,3265.00,2,Bangalore,Card,2026-05-29,3.9
+514,Handbag,"Western Wear",Lavie,Women,28,3402.00,3,Jaipur,COD,2026-05-30,4.0
+515,Saree,Topwear,H&M,Men,30,3539.00,4,Bareilly,"Net Banking",2026-05-31,4.1
+516,Hoodie,Accessories,Nike,Women,S,3676.00,1,Pune,UPI,2026-06-01,4.2
+517,Sneakers,"Indian Wear","Mast & Harbour",Men,M,3813.00,2,Hyderabad,Card,2026-06-02,4.3
+518,Dress,Activewear,Wrogn,Women,L,3950.00,3,Chennai,COD,2026-06-03,4.4
+519,Shirt,"Formal Wear",HRX,Men,XL,4087.00,4,Kolkata,"Net Banking",2026-06-04,4.5
+520,"Kurta Set","Ethnic Wear",Libas,Women,28,4224.00,1,Agra,UPI,2026-06-05,4.6
+521,"Running Shoes",Footwear,Puma,Men,30,4361.00,2,Noida,Card,2026-06-06,4.7
+522,Jeans,"Western Wear",Levis,Women,S,4498.00,3,Gurgaon,COD,2026-06-07,4.8
+523,T-Shirt,Topwear,Roadster,Men,M,4635.00,4,Ahmedabad,"Net Banking",2026-06-08,4.9
+524,Handbag,Accessories,Lavie,Women,L,4772.00,1,Chandigarh,UPI,2026-06-09,5.0
+525,Saree,"Indian Wear",H&M,Men,XL,4909.00,2,Delhi,Card,2026-06-10,3.0
+526,Hoodie,Activewear,Nike,Women,28,545.00,3,Mumbai,COD,2026-06-11,3.1
+527,Sneakers,"Formal Wear","Mast & Harbour",Men,30,682.00,4,Lucknow,"Net Banking",2026-06-12,3.2
+528,Dress,"Ethnic Wear",Wrogn,Women,S,819.00,1,Bangalore,UPI,2026-06-13,3.3
+529,Shirt,Footwear,HRX,Men,M,956.00,2,Jaipur,Card,2026-06-14,3.4
+530,"Kurta Set","Western Wear",Libas,Women,L,1093.00,3,Bareilly,COD,2026-06-15,3.5
+531,"Running Shoes",Topwear,Puma,Men,XL,1230.00,4,Pune,"Net Banking",2026-06-16,3.6
+532,Jeans,Accessories,Levis,Women,28,1367.00,1,Hyderabad,UPI,2026-06-17,3.7
+533,T-Shirt,"Indian Wear",Roadster,Men,30,1504.00,2,Chennai,Card,2026-06-18,3.8
+534,Handbag,Activewear,Lavie,Women,S,1641.00,3,Kolkata,COD,2026-06-19,3.9
+535,Saree,"Formal Wear",H&M,Men,M,1778.00,4,Agra,"Net Banking",2026-06-20,4.0
+536,Hoodie,"Ethnic Wear",Nike,Women,L,1915.00,1,Noida,UPI,2026-06-21,4.1
+537,Sneakers,Footwear,"Mast & Harbour",Men,XL,2052.00,2,Gurgaon,Card,2026-06-22,4.2
+538,Dress,"Western Wear",Wrogn,Women,28,2189.00,3,Ahmedabad,COD,2026-06-23,4.3
+539,Shirt,Topwear,HRX,Men,30,2326.00,4,Chandigarh,"Net Banking",2026-06-24,4.4
+540,"Kurta Set",Accessories,Libas,Women,S,2463.00,1,Delhi,UPI,2026-06-25,4.5
+541,"Running Shoes","Indian Wear",Puma,Men,M,2600.00,2,Mumbai,Card,2026-06-26,4.6
+542,Jeans,Activewear,Levis,Women,L,2737.00,3,Lucknow,COD,2026-06-27,4.7
+543,T-Shirt,"Formal Wear",Roadster,Men,XL,2874.00,4,Bangalore,"Net Banking",2026-06-28,4.8
+544,Handbag,"Ethnic Wear",Lavie,Women,28,3011.00,1,Jaipur,UPI,2026-06-29,4.9
+545,Saree,Footwear,H&M,Men,30,3148.00,2,Bareilly,Card,2026-06-30,5.0
+546,Hoodie,"Western Wear",Nike,Women,S,3285.00,3,Pune,COD,2026-07-01,3.0
+547,Sneakers,Topwear,"Mast & Harbour",Men,M,3422.00,4,Hyderabad,"Net Banking",2026-07-02,3.1
+548,Dress,Accessories,Wrogn,Women,L,3559.00,1,Chennai,UPI,2026-07-03,3.2
+549,Shirt,"Indian Wear",HRX,Men,XL,3696.00,2,Kolkata,Card,2026-07-04,3.3
+550,"Kurta Set",Activewear,Libas,Women,28,3833.00,3,Agra,COD,2026-07-05,3.4
+551,"Running Shoes","Formal Wear",Puma,Men,30,3970.00,4,Noida,"Net Banking",2026-07-06,3.5
+552,Jeans,"Ethnic Wear",Levis,Women,S,4107.00,1,Gurgaon,UPI,2026-07-07,3.6
+553,T-Shirt,Footwear,Roadster,Men,M,4244.00,2,Ahmedabad,Card,2026-07-08,3.7
+554,Handbag,"Western Wear",Lavie,Women,L,4381.00,3,Chandigarh,COD,2026-07-09,3.8
+555,Saree,Topwear,H&M,Men,XL,4518.00,4,Delhi,"Net Banking",2026-07-10,3.9
+556,Hoodie,Accessories,Nike,Women,28,4655.00,1,Mumbai,UPI,2026-07-11,4.0
+557,Sneakers,"Indian Wear","Mast & Harbour",Men,30,4792.00,2,Lucknow,Card,2026-07-12,4.1
+558,Dress,Activewear,Wrogn,Women,S,4929.00,3,Bangalore,COD,2026-07-13,4.2
+559,Shirt,"Formal Wear",HRX,Men,M,565.00,4,Jaipur,"Net Banking",2026-07-14,4.3
+560,"Kurta Set","Ethnic Wear",Libas,Women,L,702.00,1,Bareilly,UPI,2026-07-15,4.4
+561,"Running Shoes",Footwear,Puma,Men,XL,839.00,2,Pune,Card,2026-07-16,4.5
+562,Jeans,"Western Wear",Levis,Women,28,976.00,3,Hyderabad,COD,2026-07-17,4.6
+563,T-Shirt,Topwear,Roadster,Men,30,1113.00,4,Chennai,"Net Banking",2026-07-18,4.7
+564,Handbag,Accessories,Lavie,Women,S,1250.00,1,Kolkata,UPI,2026-07-19,4.8
+565,Saree,"Indian Wear",H&M,Men,M,1387.00,2,Agra,Card,2026-07-20,4.9
+566,Hoodie,Activewear,Nike,Women,L,1524.00,3,Noida,COD,2026-07-21,5.0
+567,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,1661.00,4,Gurgaon,"Net Banking",2026-07-22,3.0
+568,Dress,"Ethnic Wear",Wrogn,Women,28,1798.00,1,Ahmedabad,UPI,2026-07-23,3.1
+569,Shirt,Footwear,HRX,Men,30,1935.00,2,Chandigarh,Card,2026-07-24,3.2
+570,"Kurta Set","Western Wear",Libas,Women,S,2072.00,3,Delhi,COD,2026-07-25,3.3
+571,"Running Shoes",Topwear,Puma,Men,M,2209.00,4,Mumbai,"Net Banking",2026-07-26,3.4
+572,Jeans,Accessories,Levis,Women,L,2346.00,1,Lucknow,UPI,2026-07-27,3.5
+573,T-Shirt,"Indian Wear",Roadster,Men,XL,2483.00,2,Bangalore,Card,2026-07-28,3.6
+574,Handbag,Activewear,Lavie,Women,28,2620.00,3,Jaipur,COD,2026-07-29,3.7
+575,Saree,"Formal Wear",H&M,Men,30,2757.00,4,Bareilly,"Net Banking",2026-07-30,3.8
+576,Hoodie,"Ethnic Wear",Nike,Women,S,2894.00,1,Pune,UPI,2026-07-31,3.9
+577,Sneakers,Footwear,"Mast & Harbour",Men,M,3031.00,2,Hyderabad,Card,2026-08-01,4.0
+578,Dress,"Western Wear",Wrogn,Women,L,3168.00,3,Chennai,COD,2026-08-02,4.1
+579,Shirt,Topwear,HRX,Men,XL,3305.00,4,Kolkata,"Net Banking",2026-08-03,4.2
+580,"Kurta Set",Accessories,Libas,Women,28,3442.00,1,Agra,UPI,2026-08-04,4.3
+581,"Running Shoes","Indian Wear",Puma,Men,30,3579.00,2,Noida,Card,2026-08-05,4.4
+582,Jeans,Activewear,Levis,Women,S,3716.00,3,Gurgaon,COD,2026-08-06,4.5
+583,T-Shirt,"Formal Wear",Roadster,Men,M,3853.00,4,Ahmedabad,"Net Banking",2026-08-07,4.6
+584,Handbag,"Ethnic Wear",Lavie,Women,L,3990.00,1,Chandigarh,UPI,2026-08-08,4.7
+585,Saree,Footwear,H&M,Men,XL,4127.00,2,Delhi,Card,2026-08-09,4.8
+586,Hoodie,"Western Wear",Nike,Women,28,4264.00,3,Mumbai,COD,2026-08-10,4.9
+587,Sneakers,Topwear,"Mast & Harbour",Men,30,4401.00,4,Lucknow,"Net Banking",2026-08-11,5.0
+588,Dress,Accessories,Wrogn,Women,S,4538.00,1,Bangalore,UPI,2026-08-12,3.0
+589,Shirt,"Indian Wear",HRX,Men,M,4675.00,2,Jaipur,Card,2026-08-13,3.1
+590,"Kurta Set",Activewear,Libas,Women,L,4812.00,3,Bareilly,COD,2026-08-14,3.2
+591,"Running Shoes","Formal Wear",Puma,Men,XL,4949.00,4,Pune,"Net Banking",2026-08-15,3.3
+592,Jeans,"Ethnic Wear",Levis,Women,28,585.00,1,Hyderabad,UPI,2026-08-16,3.4
+593,T-Shirt,Footwear,Roadster,Men,30,722.00,2,Chennai,Card,2026-08-17,3.5
+594,Handbag,"Western Wear",Lavie,Women,S,859.00,3,Kolkata,COD,2026-08-18,3.6
+595,Saree,Topwear,H&M,Men,M,996.00,4,Agra,"Net Banking",2026-08-19,3.7
+596,Hoodie,Accessories,Nike,Women,L,1133.00,1,Noida,UPI,2026-08-20,3.8
+597,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,1270.00,2,Gurgaon,Card,2026-08-21,3.9
+598,Dress,Activewear,Wrogn,Women,28,1407.00,3,Ahmedabad,COD,2026-08-22,4.0
+599,Shirt,"Formal Wear",HRX,Men,30,1544.00,4,Chandigarh,"Net Banking",2026-08-23,4.1
+600,"Kurta Set","Ethnic Wear",Libas,Women,S,1681.00,1,Delhi,UPI,2026-08-24,4.2
+601,"Running Shoes",Footwear,Puma,Men,M,1818.00,2,Mumbai,Card,2026-08-25,4.3
+602,Jeans,"Western Wear",Levis,Women,L,1955.00,3,Lucknow,COD,2026-08-26,4.4
+603,T-Shirt,Topwear,Roadster,Men,XL,2092.00,4,Bangalore,"Net Banking",2026-08-27,4.5
+604,Handbag,Accessories,Lavie,Women,28,2229.00,1,Jaipur,UPI,2026-08-28,4.6
+605,Saree,"Indian Wear",H&M,Men,30,2366.00,2,Bareilly,Card,2026-08-29,4.7
+606,Hoodie,Activewear,Nike,Women,S,2503.00,3,Pune,COD,2026-08-30,4.8
+607,Sneakers,"Formal Wear","Mast & Harbour",Men,M,2640.00,4,Hyderabad,"Net Banking",2026-08-31,4.9
+608,Dress,"Ethnic Wear",Wrogn,Women,L,2777.00,1,Chennai,UPI,2026-09-01,5.0
+609,Shirt,Footwear,HRX,Men,XL,2914.00,2,Kolkata,Card,2026-09-02,3.0
+610,"Kurta Set","Western Wear",Libas,Women,28,3051.00,3,Agra,COD,2026-09-03,3.1
+611,"Running Shoes",Topwear,Puma,Men,30,3188.00,4,Noida,"Net Banking",2026-09-04,3.2
+612,Jeans,Accessories,Levis,Women,S,3325.00,1,Gurgaon,UPI,2026-09-05,3.3
+613,T-Shirt,"Indian Wear",Roadster,Men,M,3462.00,2,Ahmedabad,Card,2026-09-06,3.4
+614,Handbag,Activewear,Lavie,Women,L,3599.00,3,Chandigarh,COD,2026-09-07,3.5
+615,Saree,"Formal Wear",H&M,Men,XL,3736.00,4,Delhi,"Net Banking",2026-09-08,3.6
+616,Hoodie,"Ethnic Wear",Nike,Women,28,3873.00,1,Mumbai,UPI,2026-09-09,3.7
+617,Sneakers,Footwear,"Mast & Harbour",Men,30,4010.00,2,Lucknow,Card,2026-09-10,3.8
+618,Dress,"Western Wear",Wrogn,Women,S,4147.00,3,Bangalore,COD,2026-09-11,3.9
+619,Shirt,Topwear,HRX,Men,M,4284.00,4,Jaipur,"Net Banking",2026-09-12,4.0
+620,"Kurta Set",Accessories,Libas,Women,L,4421.00,1,Bareilly,UPI,2026-09-13,4.1
+621,"Running Shoes","Indian Wear",Puma,Men,XL,4558.00,2,Pune,Card,2026-09-14,4.2
+622,Jeans,Activewear,Levis,Women,28,4695.00,3,Hyderabad,COD,2026-09-15,4.3
+623,T-Shirt,"Formal Wear",Roadster,Men,30,4832.00,4,Chennai,"Net Banking",2026-09-16,4.4
+624,Handbag,"Ethnic Wear",Lavie,Women,S,4969.00,1,Kolkata,UPI,2026-09-17,4.5
+625,Saree,Footwear,H&M,Men,M,605.00,2,Agra,Card,2026-09-18,4.6
+626,Hoodie,"Western Wear",Nike,Women,L,742.00,3,Noida,COD,2026-09-19,4.7
+627,Sneakers,Topwear,"Mast & Harbour",Men,XL,879.00,4,Gurgaon,"Net Banking",2026-09-20,4.8
+628,Dress,Accessories,Wrogn,Women,28,1016.00,1,Ahmedabad,UPI,2026-09-21,4.9
+629,Shirt,"Indian Wear",HRX,Men,30,1153.00,2,Chandigarh,Card,2026-09-22,5.0
+630,"Kurta Set",Activewear,Libas,Women,S,1290.00,3,Delhi,COD,2026-09-23,3.0
+631,"Running Shoes","Formal Wear",Puma,Men,M,1427.00,4,Mumbai,"Net Banking",2026-09-24,3.1
+632,Jeans,"Ethnic Wear",Levis,Women,L,1564.00,1,Lucknow,UPI,2026-09-25,3.2
+633,T-Shirt,Footwear,Roadster,Men,XL,1701.00,2,Bangalore,Card,2026-09-26,3.3
+634,Handbag,"Western Wear",Lavie,Women,28,1838.00,3,Jaipur,COD,2026-09-27,3.4
+635,Saree,Topwear,H&M,Men,30,1975.00,4,Bareilly,"Net Banking",2026-09-28,3.5
+636,Hoodie,Accessories,Nike,Women,S,2112.00,1,Pune,UPI,2026-09-29,3.6
+637,Sneakers,"Indian Wear","Mast & Harbour",Men,M,2249.00,2,Hyderabad,Card,2026-09-30,3.7
+638,Dress,Activewear,Wrogn,Women,L,2386.00,3,Chennai,COD,2026-10-01,3.8
+639,Shirt,"Formal Wear",HRX,Men,XL,2523.00,4,Kolkata,"Net Banking",2026-10-02,3.9
+640,"Kurta Set","Ethnic Wear",Libas,Women,28,2660.00,1,Agra,UPI,2026-10-03,4.0
+641,"Running Shoes",Footwear,Puma,Men,30,2797.00,2,Noida,Card,2026-10-04,4.1
+642,Jeans,"Western Wear",Levis,Women,S,2934.00,3,Gurgaon,COD,2026-10-05,4.2
+643,T-Shirt,Topwear,Roadster,Men,M,3071.00,4,Ahmedabad,"Net Banking",2026-10-06,4.3
+644,Handbag,Accessories,Lavie,Women,L,3208.00,1,Chandigarh,UPI,2026-10-07,4.4
+645,Saree,"Indian Wear",H&M,Men,XL,3345.00,2,Delhi,Card,2026-10-08,4.5
+646,Hoodie,Activewear,Nike,Women,28,3482.00,3,Mumbai,COD,2026-10-09,4.6
+647,Sneakers,"Formal Wear","Mast & Harbour",Men,30,3619.00,4,Lucknow,"Net Banking",2026-10-10,4.7
+648,Dress,"Ethnic Wear",Wrogn,Women,S,3756.00,1,Bangalore,UPI,2026-10-11,4.8
+649,Shirt,Footwear,HRX,Men,M,3893.00,2,Jaipur,Card,2026-10-12,4.9
+650,"Kurta Set","Western Wear",Libas,Women,L,4030.00,3,Bareilly,COD,2026-10-13,5.0
+651,"Running Shoes",Topwear,Puma,Men,XL,4167.00,4,Pune,"Net Banking",2026-10-14,3.0
+652,Jeans,Accessories,Levis,Women,28,4304.00,1,Hyderabad,UPI,2026-10-15,3.1
+653,T-Shirt,"Indian Wear",Roadster,Men,30,4441.00,2,Chennai,Card,2026-10-16,3.2
+654,Handbag,Activewear,Lavie,Women,S,4578.00,3,Kolkata,COD,2026-10-17,3.3
+655,Saree,"Formal Wear",H&M,Men,M,4715.00,4,Agra,"Net Banking",2026-10-18,3.4
+656,Hoodie,"Ethnic Wear",Nike,Women,L,4852.00,1,Noida,UPI,2026-10-19,3.5
+657,Sneakers,Footwear,"Mast & Harbour",Men,XL,4989.00,2,Gurgaon,Card,2026-10-20,3.6
+658,Dress,"Western Wear",Wrogn,Women,28,625.00,3,Ahmedabad,COD,2026-10-21,3.7
+659,Shirt,Topwear,HRX,Men,30,762.00,4,Chandigarh,"Net Banking",2026-10-22,3.8
+660,"Kurta Set",Accessories,Libas,Women,S,899.00,1,Delhi,UPI,2026-10-23,3.9
+661,"Running Shoes","Indian Wear",Puma,Men,M,1036.00,2,Mumbai,Card,2026-10-24,4.0
+662,Jeans,Activewear,Levis,Women,L,1173.00,3,Lucknow,COD,2026-10-25,4.1
+663,T-Shirt,"Formal Wear",Roadster,Men,XL,1310.00,4,Bangalore,"Net Banking",2026-10-26,4.2
+664,Handbag,"Ethnic Wear",Lavie,Women,28,1447.00,1,Jaipur,UPI,2026-10-27,4.3
+665,Saree,Footwear,H&M,Men,30,1584.00,2,Bareilly,Card,2026-10-28,4.4
+666,Hoodie,"Western Wear",Nike,Women,S,1721.00,3,Pune,COD,2026-10-29,4.5
+667,Sneakers,Topwear,"Mast & Harbour",Men,M,1858.00,4,Hyderabad,"Net Banking",2026-10-30,4.6
+668,Dress,Accessories,Wrogn,Women,L,1995.00,1,Chennai,UPI,2026-10-31,4.7
+669,Shirt,"Indian Wear",HRX,Men,XL,2132.00,2,Kolkata,Card,2026-11-01,4.8
+670,"Kurta Set",Activewear,Libas,Women,28,2269.00,3,Agra,COD,2026-11-02,4.9
+671,"Running Shoes","Formal Wear",Puma,Men,30,2406.00,4,Noida,"Net Banking",2026-11-03,5.0
+672,Jeans,"Ethnic Wear",Levis,Women,S,2543.00,1,Gurgaon,UPI,2026-11-04,3.0
+673,T-Shirt,Footwear,Roadster,Men,M,2680.00,2,Ahmedabad,Card,2026-11-05,3.1
+674,Handbag,"Western Wear",Lavie,Women,L,2817.00,3,Chandigarh,COD,2026-11-06,3.2
+675,Saree,Topwear,H&M,Men,XL,2954.00,4,Delhi,"Net Banking",2026-11-07,3.3
+676,Hoodie,Accessories,Nike,Women,28,3091.00,1,Mumbai,UPI,2026-11-08,3.4
+677,Sneakers,"Indian Wear","Mast & Harbour",Men,30,3228.00,2,Lucknow,Card,2026-11-09,3.5
+678,Dress,Activewear,Wrogn,Women,S,3365.00,3,Bangalore,COD,2026-11-10,3.6
+679,Shirt,"Formal Wear",HRX,Men,M,3502.00,4,Jaipur,"Net Banking",2026-11-11,3.7
+680,"Kurta Set","Ethnic Wear",Libas,Women,L,3639.00,1,Bareilly,UPI,2026-11-12,3.8
+681,"Running Shoes",Footwear,Puma,Men,XL,3776.00,2,Pune,Card,2026-11-13,3.9
+682,Jeans,"Western Wear",Levis,Women,28,3913.00,3,Hyderabad,COD,2026-11-14,4.0
+683,T-Shirt,Topwear,Roadster,Men,30,4050.00,4,Chennai,"Net Banking",2026-11-15,4.1
+684,Handbag,Accessories,Lavie,Women,S,4187.00,1,Kolkata,UPI,2026-11-16,4.2
+685,Saree,"Indian Wear",H&M,Men,M,4324.00,2,Agra,Card,2026-11-17,4.3
+686,Hoodie,Activewear,Nike,Women,L,4461.00,3,Noida,COD,2026-11-18,4.4
+687,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,4598.00,4,Gurgaon,"Net Banking",2026-11-19,4.5
+688,Dress,"Ethnic Wear",Wrogn,Women,28,4735.00,1,Ahmedabad,UPI,2026-11-20,4.6
+689,Shirt,Footwear,HRX,Men,30,4872.00,2,Chandigarh,Card,2026-11-21,4.7
+690,"Kurta Set","Western Wear",Libas,Women,S,508.00,3,Delhi,COD,2026-11-22,4.8
+691,"Running Shoes",Topwear,Puma,Men,M,645.00,4,Mumbai,"Net Banking",2026-11-23,4.9
+692,Jeans,Accessories,Levis,Women,L,782.00,1,Lucknow,UPI,2026-11-24,5.0
+693,T-Shirt,"Indian Wear",Roadster,Men,XL,919.00,2,Bangalore,Card,2026-11-25,3.0
+694,Handbag,Activewear,Lavie,Women,28,1056.00,3,Jaipur,COD,2026-11-26,3.1
+695,Saree,"Formal Wear",H&M,Men,30,1193.00,4,Bareilly,"Net Banking",2026-11-27,3.2
+696,Hoodie,"Ethnic Wear",Nike,Women,S,1330.00,1,Pune,UPI,2026-11-28,3.3
+697,Sneakers,Footwear,"Mast & Harbour",Men,M,1467.00,2,Hyderabad,Card,2026-11-29,3.4
+698,Dress,"Western Wear",Wrogn,Women,L,1604.00,3,Chennai,COD,2026-11-30,3.5
+699,Shirt,Topwear,HRX,Men,XL,1741.00,4,Kolkata,"Net Banking",2026-12-01,3.6
+700,"Kurta Set",Accessories,Libas,Women,28,1878.00,1,Agra,UPI,2026-12-02,3.7
+701,"Running Shoes","Indian Wear",Puma,Men,30,2015.00,2,Noida,Card,2026-12-03,3.8
+702,Jeans,Activewear,Levis,Women,S,2152.00,3,Gurgaon,COD,2026-12-04,3.9
+703,T-Shirt,"Formal Wear",Roadster,Men,M,2289.00,4,Ahmedabad,"Net Banking",2026-12-05,4.0
+704,Handbag,"Ethnic Wear",Lavie,Women,L,2426.00,1,Chandigarh,UPI,2026-12-06,4.1
+705,Saree,Footwear,H&M,Men,XL,2563.00,2,Delhi,Card,2026-12-07,4.2
+706,Hoodie,"Western Wear",Nike,Women,28,2700.00,3,Mumbai,COD,2026-12-08,4.3
+707,Sneakers,Topwear,"Mast & Harbour",Men,30,2837.00,4,Lucknow,"Net Banking",2026-12-09,4.4
+708,Dress,Accessories,Wrogn,Women,S,2974.00,1,Bangalore,UPI,2026-12-10,4.5
+709,Shirt,"Indian Wear",HRX,Men,M,3111.00,2,Jaipur,Card,2026-12-11,4.6
+710,"Kurta Set",Activewear,Libas,Women,L,3248.00,3,Bareilly,COD,2026-12-12,4.7
+711,"Running Shoes","Formal Wear",Puma,Men,XL,3385.00,4,Pune,"Net Banking",2026-12-13,4.8
+712,Jeans,"Ethnic Wear",Levis,Women,28,3522.00,1,Hyderabad,UPI,2026-12-14,4.9
+713,T-Shirt,Footwear,Roadster,Men,30,3659.00,2,Chennai,Card,2026-12-15,5.0
+714,Handbag,"Western Wear",Lavie,Women,S,3796.00,3,Kolkata,COD,2026-12-16,3.0
+715,Saree,Topwear,H&M,Men,M,3933.00,4,Agra,"Net Banking",2026-12-17,3.1
+716,Hoodie,Accessories,Nike,Women,L,4070.00,1,Noida,UPI,2026-12-18,3.2
+717,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,4207.00,2,Gurgaon,Card,2026-12-19,3.3
+718,Dress,Activewear,Wrogn,Women,28,4344.00,3,Ahmedabad,COD,2026-12-20,3.4
+719,Shirt,"Formal Wear",HRX,Men,30,4481.00,4,Chandigarh,"Net Banking",2026-12-21,3.5
+720,"Kurta Set","Ethnic Wear",Libas,Women,S,4618.00,1,Delhi,UPI,2026-12-22,3.6
+721,"Running Shoes",Footwear,Puma,Men,M,4755.00,2,Mumbai,Card,2026-12-23,3.7
+722,Jeans,"Western Wear",Levis,Women,L,4892.00,3,Lucknow,COD,2026-12-24,3.8
+723,T-Shirt,Topwear,Roadster,Men,XL,528.00,4,Bangalore,"Net Banking",2026-12-25,3.9
+724,Handbag,Accessories,Lavie,Women,28,665.00,1,Jaipur,UPI,2026-12-26,4.0
+725,Saree,"Indian Wear",H&M,Men,30,802.00,2,Bareilly,Card,2026-12-27,4.1
+726,Hoodie,Activewear,Nike,Women,S,939.00,3,Pune,COD,2026-12-28,4.2
+727,Sneakers,"Formal Wear","Mast & Harbour",Men,M,1076.00,4,Hyderabad,"Net Banking",2026-12-29,4.3
+728,Dress,"Ethnic Wear",Wrogn,Women,L,1213.00,1,Chennai,UPI,2026-12-30,4.4
+729,Shirt,Footwear,HRX,Men,XL,1350.00,2,Kolkata,Card,2026-12-31,4.5
+730,"Kurta Set","Western Wear",Libas,Women,28,1487.00,3,Agra,COD,2026-01-01,4.6
+731,"Running Shoes",Topwear,Puma,Men,30,1624.00,4,Noida,"Net Banking",2026-01-02,4.7
+732,Jeans,Accessories,Levis,Women,S,1761.00,1,Gurgaon,UPI,2026-01-03,4.8
+733,T-Shirt,"Indian Wear",Roadster,Men,M,1898.00,2,Ahmedabad,Card,2026-01-04,4.9
+734,Handbag,Activewear,Lavie,Women,L,2035.00,3,Chandigarh,COD,2026-01-05,5.0
+735,Saree,"Formal Wear",H&M,Men,XL,2172.00,4,Delhi,"Net Banking",2026-01-06,3.0
+736,Hoodie,"Ethnic Wear",Nike,Women,28,2309.00,1,Mumbai,UPI,2026-01-07,3.1
+737,Sneakers,Footwear,"Mast & Harbour",Men,30,2446.00,2,Lucknow,Card,2026-01-08,3.2
+738,Dress,"Western Wear",Wrogn,Women,S,2583.00,3,Bangalore,COD,2026-01-09,3.3
+739,Shirt,Topwear,HRX,Men,M,2720.00,4,Jaipur,"Net Banking",2026-01-10,3.4
+740,"Kurta Set",Accessories,Libas,Women,L,2857.00,1,Bareilly,UPI,2026-01-11,3.5
+741,"Running Shoes","Indian Wear",Puma,Men,XL,2994.00,2,Pune,Card,2026-01-12,3.6
+742,Jeans,Activewear,Levis,Women,28,3131.00,3,Hyderabad,COD,2026-01-13,3.7
+743,T-Shirt,"Formal Wear",Roadster,Men,30,3268.00,4,Chennai,"Net Banking",2026-01-14,3.8
+744,Handbag,"Ethnic Wear",Lavie,Women,S,3405.00,1,Kolkata,UPI,2026-01-15,3.9
+745,Saree,Footwear,H&M,Men,M,3542.00,2,Agra,Card,2026-01-16,4.0
+746,Hoodie,"Western Wear",Nike,Women,L,3679.00,3,Noida,COD,2026-01-17,4.1
+747,Sneakers,Topwear,"Mast & Harbour",Men,XL,3816.00,4,Gurgaon,"Net Banking",2026-01-18,4.2
+748,Dress,Accessories,Wrogn,Women,28,3953.00,1,Ahmedabad,UPI,2026-01-19,4.3
+749,Shirt,"Indian Wear",HRX,Men,30,4090.00,2,Chandigarh,Card,2026-01-20,4.4
+750,"Kurta Set",Activewear,Libas,Women,S,4227.00,3,Delhi,COD,2026-01-21,4.5
+751,"Running Shoes","Formal Wear",Puma,Men,M,4364.00,4,Mumbai,"Net Banking",2026-01-22,4.6
+752,Jeans,"Ethnic Wear",Levis,Women,L,4501.00,1,Lucknow,UPI,2026-01-23,4.7
+753,T-Shirt,Footwear,Roadster,Men,XL,4638.00,2,Bangalore,Card,2026-01-24,4.8
+754,Handbag,"Western Wear",Lavie,Women,28,4775.00,3,Jaipur,COD,2026-01-25,4.9
+755,Saree,Topwear,H&M,Men,30,4912.00,4,Bareilly,"Net Banking",2026-01-26,5.0
+756,Hoodie,Accessories,Nike,Women,S,548.00,1,Pune,UPI,2026-01-27,3.0
+757,Sneakers,"Indian Wear","Mast & Harbour",Men,M,685.00,2,Hyderabad,Card,2026-01-28,3.1
+758,Dress,Activewear,Wrogn,Women,L,822.00,3,Chennai,COD,2026-01-29,3.2
+759,Shirt,"Formal Wear",HRX,Men,XL,959.00,4,Kolkata,"Net Banking",2026-01-30,3.3
+760,"Kurta Set","Ethnic Wear",Libas,Women,28,1096.00,1,Agra,UPI,2026-01-31,3.4
+761,"Running Shoes",Footwear,Puma,Men,30,1233.00,2,Noida,Card,2026-02-01,3.5
+762,Jeans,"Western Wear",Levis,Women,S,1370.00,3,Gurgaon,COD,2026-02-02,3.6
+763,T-Shirt,Topwear,Roadster,Men,M,1507.00,4,Ahmedabad,"Net Banking",2026-02-03,3.7
+764,Handbag,Accessories,Lavie,Women,L,1644.00,1,Chandigarh,UPI,2026-02-04,3.8
+765,Saree,"Indian Wear",H&M,Men,XL,1781.00,2,Delhi,Card,2026-02-05,3.9
+766,Hoodie,Activewear,Nike,Women,28,1918.00,3,Mumbai,COD,2026-02-06,4.0
+767,Sneakers,"Formal Wear","Mast & Harbour",Men,30,2055.00,4,Lucknow,"Net Banking",2026-02-07,4.1
+768,Dress,"Ethnic Wear",Wrogn,Women,S,2192.00,1,Bangalore,UPI,2026-02-08,4.2
+769,Shirt,Footwear,HRX,Men,M,2329.00,2,Jaipur,Card,2026-02-09,4.3
+770,"Kurta Set","Western Wear",Libas,Women,L,2466.00,3,Bareilly,COD,2026-02-10,4.4
+771,"Running Shoes",Topwear,Puma,Men,XL,2603.00,4,Pune,"Net Banking",2026-02-11,4.5
+772,Jeans,Accessories,Levis,Women,28,2740.00,1,Hyderabad,UPI,2026-02-12,4.6
+773,T-Shirt,"Indian Wear",Roadster,Men,30,2877.00,2,Chennai,Card,2026-02-13,4.7
+774,Handbag,Activewear,Lavie,Women,S,3014.00,3,Kolkata,COD,2026-02-14,4.8
+775,Saree,"Formal Wear",H&M,Men,M,3151.00,4,Agra,"Net Banking",2026-02-15,4.9
+776,Hoodie,"Ethnic Wear",Nike,Women,L,3288.00,1,Noida,UPI,2026-02-16,5.0
+777,Sneakers,Footwear,"Mast & Harbour",Men,XL,3425.00,2,Gurgaon,Card,2026-02-17,3.0
+778,Dress,"Western Wear",Wrogn,Women,28,3562.00,3,Ahmedabad,COD,2026-02-18,3.1
+779,Shirt,Topwear,HRX,Men,30,3699.00,4,Chandigarh,"Net Banking",2026-02-19,3.2
+780,"Kurta Set",Accessories,Libas,Women,S,3836.00,1,Delhi,UPI,2026-02-20,3.3
+781,"Running Shoes","Indian Wear",Puma,Men,M,3973.00,2,Mumbai,Card,2026-02-21,3.4
+782,Jeans,Activewear,Levis,Women,L,4110.00,3,Lucknow,COD,2026-02-22,3.5
+783,T-Shirt,"Formal Wear",Roadster,Men,XL,4247.00,4,Bangalore,"Net Banking",2026-02-23,3.6
+784,Handbag,"Ethnic Wear",Lavie,Women,28,4384.00,1,Jaipur,UPI,2026-02-24,3.7
+785,Saree,Footwear,H&M,Men,30,4521.00,2,Bareilly,Card,2026-02-25,3.8
+786,Hoodie,"Western Wear",Nike,Women,S,4658.00,3,Pune,COD,2026-02-26,3.9
+787,Sneakers,Topwear,"Mast & Harbour",Men,M,4795.00,4,Hyderabad,"Net Banking",2026-02-27,4.0
+788,Dress,Accessories,Wrogn,Women,L,4932.00,1,Chennai,UPI,2026-02-28,4.1
+789,Shirt,"Indian Wear",HRX,Men,XL,568.00,2,Kolkata,Card,2026-03-01,4.2
+790,"Kurta Set",Activewear,Libas,Women,28,705.00,3,Agra,COD,2026-03-02,4.3
+791,"Running Shoes","Formal Wear",Puma,Men,30,842.00,4,Noida,"Net Banking",2026-03-03,4.4
+792,Jeans,"Ethnic Wear",Levis,Women,S,979.00,1,Gurgaon,UPI,2026-03-04,4.5
+793,T-Shirt,Footwear,Roadster,Men,M,1116.00,2,Ahmedabad,Card,2026-03-05,4.6
+794,Handbag,"Western Wear",Lavie,Women,L,1253.00,3,Chandigarh,COD,2026-03-06,4.7
+795,Saree,Topwear,H&M,Men,XL,1390.00,4,Delhi,"Net Banking",2026-03-07,4.8
+796,Hoodie,Accessories,Nike,Women,28,1527.00,1,Mumbai,UPI,2026-03-08,4.9
+797,Sneakers,"Indian Wear","Mast & Harbour",Men,30,1664.00,2,Lucknow,Card,2026-03-09,5.0
+798,Dress,Activewear,Wrogn,Women,S,1801.00,3,Bangalore,COD,2026-03-10,3.0
+799,Shirt,"Formal Wear",HRX,Men,M,1938.00,4,Jaipur,"Net Banking",2026-03-11,3.1
+800,"Kurta Set","Ethnic Wear",Libas,Women,L,2075.00,1,Bareilly,UPI,2026-03-12,3.2
+801,"Running Shoes",Footwear,Puma,Men,XL,2212.00,2,Pune,Card,2026-03-13,3.3
+802,Jeans,"Western Wear",Levis,Women,28,2349.00,3,Hyderabad,COD,2026-03-14,3.4
+803,T-Shirt,Topwear,Roadster,Men,30,2486.00,4,Chennai,"Net Banking",2026-03-15,3.5
+804,Handbag,Accessories,Lavie,Women,S,2623.00,1,Kolkata,UPI,2026-03-16,3.6
+805,Saree,"Indian Wear",H&M,Men,M,2760.00,2,Agra,Card,2026-03-17,3.7
+806,Hoodie,Activewear,Nike,Women,L,2897.00,3,Noida,COD,2026-03-18,3.8
+807,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,3034.00,4,Gurgaon,"Net Banking",2026-03-19,3.9
+808,Dress,"Ethnic Wear",Wrogn,Women,28,3171.00,1,Ahmedabad,UPI,2026-03-20,4.0
+809,Shirt,Footwear,HRX,Men,30,3308.00,2,Chandigarh,Card,2026-03-21,4.1
+810,"Kurta Set","Western Wear",Libas,Women,S,3445.00,3,Delhi,COD,2026-03-22,4.2
+811,"Running Shoes",Topwear,Puma,Men,M,3582.00,4,Mumbai,"Net Banking",2026-03-23,4.3
+812,Jeans,Accessories,Levis,Women,L,3719.00,1,Lucknow,UPI,2026-03-24,4.4
+813,T-Shirt,"Indian Wear",Roadster,Men,XL,3856.00,2,Bangalore,Card,2026-03-25,4.5
+814,Handbag,Activewear,Lavie,Women,28,3993.00,3,Jaipur,COD,2026-03-26,4.6
+815,Saree,"Formal Wear",H&M,Men,30,4130.00,4,Bareilly,"Net Banking",2026-03-27,4.7
+816,Hoodie,"Ethnic Wear",Nike,Women,S,4267.00,1,Pune,UPI,2026-03-28,4.8
+817,Sneakers,Footwear,"Mast & Harbour",Men,M,4404.00,2,Hyderabad,Card,2026-03-29,4.9
+818,Dress,"Western Wear",Wrogn,Women,L,4541.00,3,Chennai,COD,2026-03-30,5.0
+819,Shirt,Topwear,HRX,Men,XL,4678.00,4,Kolkata,"Net Banking",2026-03-31,3.0
+820,"Kurta Set",Accessories,Libas,Women,28,4815.00,1,Agra,UPI,2026-04-01,3.1
+821,"Running Shoes","Indian Wear",Puma,Men,30,4952.00,2,Noida,Card,2026-04-02,3.2
+822,Jeans,Activewear,Levis,Women,S,588.00,3,Gurgaon,COD,2026-04-03,3.3
+823,T-Shirt,"Formal Wear",Roadster,Men,M,725.00,4,Ahmedabad,"Net Banking",2026-04-04,3.4
+824,Handbag,"Ethnic Wear",Lavie,Women,L,862.00,1,Chandigarh,UPI,2026-04-05,3.5
+825,Saree,Footwear,H&M,Men,XL,999.00,2,Delhi,Card,2026-04-06,3.6
+826,Hoodie,"Western Wear",Nike,Women,28,1136.00,3,Mumbai,COD,2026-04-07,3.7
+827,Sneakers,Topwear,"Mast & Harbour",Men,30,1273.00,4,Lucknow,"Net Banking",2026-04-08,3.8
+828,Dress,Accessories,Wrogn,Women,S,1410.00,1,Bangalore,UPI,2026-04-09,3.9
+829,Shirt,"Indian Wear",HRX,Men,M,1547.00,2,Jaipur,Card,2026-04-10,4.0
+830,"Kurta Set",Activewear,Libas,Women,L,1684.00,3,Bareilly,COD,2026-04-11,4.1
+831,"Running Shoes","Formal Wear",Puma,Men,XL,1821.00,4,Pune,"Net Banking",2026-04-12,4.2
+832,Jeans,"Ethnic Wear",Levis,Women,28,1958.00,1,Hyderabad,UPI,2026-04-13,4.3
+833,T-Shirt,Footwear,Roadster,Men,30,2095.00,2,Chennai,Card,2026-04-14,4.4
+834,Handbag,"Western Wear",Lavie,Women,S,2232.00,3,Kolkata,COD,2026-04-15,4.5
+835,Saree,Topwear,H&M,Men,M,2369.00,4,Agra,"Net Banking",2026-04-16,4.6
+836,Hoodie,Accessories,Nike,Women,L,2506.00,1,Noida,UPI,2026-04-17,4.7
+837,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,2643.00,2,Gurgaon,Card,2026-04-18,4.8
+838,Dress,Activewear,Wrogn,Women,28,2780.00,3,Ahmedabad,COD,2026-04-19,4.9
+839,Shirt,"Formal Wear",HRX,Men,30,2917.00,4,Chandigarh,"Net Banking",2026-04-20,5.0
+840,"Kurta Set","Ethnic Wear",Libas,Women,S,3054.00,1,Delhi,UPI,2026-04-21,3.0
+841,"Running Shoes",Footwear,Puma,Men,M,3191.00,2,Mumbai,Card,2026-04-22,3.1
+842,Jeans,"Western Wear",Levis,Women,L,3328.00,3,Lucknow,COD,2026-04-23,3.2
+843,T-Shirt,Topwear,Roadster,Men,XL,3465.00,4,Bangalore,"Net Banking",2026-04-24,3.3
+844,Handbag,Accessories,Lavie,Women,28,3602.00,1,Jaipur,UPI,2026-04-25,3.4
+845,Saree,"Indian Wear",H&M,Men,30,3739.00,2,Bareilly,Card,2026-04-26,3.5
+846,Hoodie,Activewear,Nike,Women,S,3876.00,3,Pune,COD,2026-04-27,3.6
+847,Sneakers,"Formal Wear","Mast & Harbour",Men,M,4013.00,4,Hyderabad,"Net Banking",2026-04-28,3.7
+848,Dress,"Ethnic Wear",Wrogn,Women,L,4150.00,1,Chennai,UPI,2026-04-29,3.8
+849,Shirt,Footwear,HRX,Men,XL,4287.00,2,Kolkata,Card,2026-04-30,3.9
+850,"Kurta Set","Western Wear",Libas,Women,28,4424.00,3,Agra,COD,2026-05-01,4.0
+851,"Running Shoes",Topwear,Puma,Men,30,4561.00,4,Noida,"Net Banking",2026-05-02,4.1
+852,Jeans,Accessories,Levis,Women,S,4698.00,1,Gurgaon,UPI,2026-05-03,4.2
+853,T-Shirt,"Indian Wear",Roadster,Men,M,4835.00,2,Ahmedabad,Card,2026-05-04,4.3
+854,Handbag,Activewear,Lavie,Women,L,4972.00,3,Chandigarh,COD,2026-05-05,4.4
+855,Saree,"Formal Wear",H&M,Men,XL,608.00,4,Delhi,"Net Banking",2026-05-06,4.5
+856,Hoodie,"Ethnic Wear",Nike,Women,28,745.00,1,Mumbai,UPI,2026-05-07,4.6
+857,Sneakers,Footwear,"Mast & Harbour",Men,30,882.00,2,Lucknow,Card,2026-05-08,4.7
+858,Dress,"Western Wear",Wrogn,Women,S,1019.00,3,Bangalore,COD,2026-05-09,4.8
+859,Shirt,Topwear,HRX,Men,M,1156.00,4,Jaipur,"Net Banking",2026-05-10,4.9
+860,"Kurta Set",Accessories,Libas,Women,L,1293.00,1,Bareilly,UPI,2026-05-11,5.0
+861,"Running Shoes","Indian Wear",Puma,Men,XL,1430.00,2,Pune,Card,2026-05-12,3.0
+862,Jeans,Activewear,Levis,Women,28,1567.00,3,Hyderabad,COD,2026-05-13,3.1
+863,T-Shirt,"Formal Wear",Roadster,Men,30,1704.00,4,Chennai,"Net Banking",2026-05-14,3.2
+864,Handbag,"Ethnic Wear",Lavie,Women,S,1841.00,1,Kolkata,UPI,2026-05-15,3.3
+865,Saree,Footwear,H&M,Men,M,1978.00,2,Agra,Card,2026-05-16,3.4
+866,Hoodie,"Western Wear",Nike,Women,L,2115.00,3,Noida,COD,2026-05-17,3.5
+867,Sneakers,Topwear,"Mast & Harbour",Men,XL,2252.00,4,Gurgaon,"Net Banking",2026-05-18,3.6
+868,Dress,Accessories,Wrogn,Women,28,2389.00,1,Ahmedabad,UPI,2026-05-19,3.7
+869,Shirt,"Indian Wear",HRX,Men,30,2526.00,2,Chandigarh,Card,2026-05-20,3.8
+870,"Kurta Set",Activewear,Libas,Women,S,2663.00,3,Delhi,COD,2026-05-21,3.9
+871,"Running Shoes","Formal Wear",Puma,Men,M,2800.00,4,Mumbai,"Net Banking",2026-05-22,4.0
+872,Jeans,"Ethnic Wear",Levis,Women,L,2937.00,1,Lucknow,UPI,2026-05-23,4.1
+873,T-Shirt,Footwear,Roadster,Men,XL,3074.00,2,Bangalore,Card,2026-05-24,4.2
+874,Handbag,"Western Wear",Lavie,Women,28,3211.00,3,Jaipur,COD,2026-05-25,4.3
+875,Saree,Topwear,H&M,Men,30,3348.00,4,Bareilly,"Net Banking",2026-05-26,4.4
+876,Hoodie,Accessories,Nike,Women,S,3485.00,1,Pune,UPI,2026-05-27,4.5
+877,Sneakers,"Indian Wear","Mast & Harbour",Men,M,3622.00,2,Hyderabad,Card,2026-05-28,4.6
+878,Dress,Activewear,Wrogn,Women,L,3759.00,3,Chennai,COD,2026-05-29,4.7
+879,Shirt,"Formal Wear",HRX,Men,XL,3896.00,4,Kolkata,"Net Banking",2026-05-30,4.8
+880,"Kurta Set","Ethnic Wear",Libas,Women,28,4033.00,1,Agra,UPI,2026-05-31,4.9
+881,"Running Shoes",Footwear,Puma,Men,30,4170.00,2,Noida,Card,2026-06-01,5.0
+882,Jeans,"Western Wear",Levis,Women,S,4307.00,3,Gurgaon,COD,2026-06-02,3.0
+883,T-Shirt,Topwear,Roadster,Men,M,4444.00,4,Ahmedabad,"Net Banking",2026-06-03,3.1
+884,Handbag,Accessories,Lavie,Women,L,4581.00,1,Chandigarh,UPI,2026-06-04,3.2
+885,Saree,"Indian Wear",H&M,Men,XL,4718.00,2,Delhi,Card,2026-06-05,3.3
+886,Hoodie,Activewear,Nike,Women,28,4855.00,3,Mumbai,COD,2026-06-06,3.4
+887,Sneakers,"Formal Wear","Mast & Harbour",Men,30,4992.00,4,Lucknow,"Net Banking",2026-06-07,3.5
+888,Dress,"Ethnic Wear",Wrogn,Women,S,628.00,1,Bangalore,UPI,2026-06-08,3.6
+889,Shirt,Footwear,HRX,Men,M,765.00,2,Jaipur,Card,2026-06-09,3.7
+890,"Kurta Set","Western Wear",Libas,Women,L,902.00,3,Bareilly,COD,2026-06-10,3.8
+891,"Running Shoes",Topwear,Puma,Men,XL,1039.00,4,Pune,"Net Banking",2026-06-11,3.9
+892,Jeans,Accessories,Levis,Women,28,1176.00,1,Hyderabad,UPI,2026-06-12,4.0
+893,T-Shirt,"Indian Wear",Roadster,Men,30,1313.00,2,Chennai,Card,2026-06-13,4.1
+894,Handbag,Activewear,Lavie,Women,S,1450.00,3,Kolkata,COD,2026-06-14,4.2
+895,Saree,"Formal Wear",H&M,Men,M,1587.00,4,Agra,"Net Banking",2026-06-15,4.3
+896,Hoodie,"Ethnic Wear",Nike,Women,L,1724.00,1,Noida,UPI,2026-06-16,4.4
+897,Sneakers,Footwear,"Mast & Harbour",Men,XL,1861.00,2,Gurgaon,Card,2026-06-17,4.5
+898,Dress,"Western Wear",Wrogn,Women,28,1998.00,3,Ahmedabad,COD,2026-06-18,4.6
+899,Shirt,Topwear,HRX,Men,30,2135.00,4,Chandigarh,"Net Banking",2026-06-19,4.7
+900,"Kurta Set",Accessories,Libas,Women,S,2272.00,1,Delhi,UPI,2026-06-20,4.8
+901,"Running Shoes","Indian Wear",Puma,Men,M,2409.00,2,Mumbai,Card,2026-06-21,4.9
+902,Jeans,Activewear,Levis,Women,L,2546.00,3,Lucknow,COD,2026-06-22,5.0
+903,T-Shirt,"Formal Wear",Roadster,Men,XL,2683.00,4,Bangalore,"Net Banking",2026-06-23,3.0
+904,Handbag,"Ethnic Wear",Lavie,Women,28,2820.00,1,Jaipur,UPI,2026-06-24,3.1
+905,Saree,Footwear,H&M,Men,30,2957.00,2,Bareilly,Card,2026-06-25,3.2
+906,Hoodie,"Western Wear",Nike,Women,S,3094.00,3,Pune,COD,2026-06-26,3.3
+907,Sneakers,Topwear,"Mast & Harbour",Men,M,3231.00,4,Hyderabad,"Net Banking",2026-06-27,3.4
+908,Dress,Accessories,Wrogn,Women,L,3368.00,1,Chennai,UPI,2026-06-28,3.5
+909,Shirt,"Indian Wear",HRX,Men,XL,3505.00,2,Kolkata,Card,2026-06-29,3.6
+910,"Kurta Set",Activewear,Libas,Women,28,3642.00,3,Agra,COD,2026-06-30,3.7
+911,"Running Shoes","Formal Wear",Puma,Men,30,3779.00,4,Noida,"Net Banking",2026-07-01,3.8
+912,Jeans,"Ethnic Wear",Levis,Women,S,3916.00,1,Gurgaon,UPI,2026-07-02,3.9
+913,T-Shirt,Footwear,Roadster,Men,M,4053.00,2,Ahmedabad,Card,2026-07-03,4.0
+914,Handbag,"Western Wear",Lavie,Women,L,4190.00,3,Chandigarh,COD,2026-07-04,4.1
+915,Saree,Topwear,H&M,Men,XL,4327.00,4,Delhi,"Net Banking",2026-07-05,4.2
+916,Hoodie,Accessories,Nike,Women,28,4464.00,1,Mumbai,UPI,2026-07-06,4.3
+917,Sneakers,"Indian Wear","Mast & Harbour",Men,30,4601.00,2,Lucknow,Card,2026-07-07,4.4
+918,Dress,Activewear,Wrogn,Women,S,4738.00,3,Bangalore,COD,2026-07-08,4.5
+919,Shirt,"Formal Wear",HRX,Men,M,4875.00,4,Jaipur,"Net Banking",2026-07-09,4.6
+920,"Kurta Set","Ethnic Wear",Libas,Women,L,511.00,1,Bareilly,UPI,2026-07-10,4.7
+921,"Running Shoes",Footwear,Puma,Men,XL,648.00,2,Pune,Card,2026-07-11,4.8
+922,Jeans,"Western Wear",Levis,Women,28,785.00,3,Hyderabad,COD,2026-07-12,4.9
+923,T-Shirt,Topwear,Roadster,Men,30,922.00,4,Chennai,"Net Banking",2026-07-13,5.0
+924,Handbag,Accessories,Lavie,Women,S,1059.00,1,Kolkata,UPI,2026-07-14,3.0
+925,Saree,"Indian Wear",H&M,Men,M,1196.00,2,Agra,Card,2026-07-15,3.1
+926,Hoodie,Activewear,Nike,Women,L,1333.00,3,Noida,COD,2026-07-16,3.2
+927,Sneakers,"Formal Wear","Mast & Harbour",Men,XL,1470.00,4,Gurgaon,"Net Banking",2026-07-17,3.3
+928,Dress,"Ethnic Wear",Wrogn,Women,28,1607.00,1,Ahmedabad,UPI,2026-07-18,3.4
+929,Shirt,Footwear,HRX,Men,30,1744.00,2,Chandigarh,Card,2026-07-19,3.5
+930,"Kurta Set","Western Wear",Libas,Women,S,1881.00,3,Delhi,COD,2026-07-20,3.6
+931,"Running Shoes",Topwear,Puma,Men,M,2018.00,4,Mumbai,"Net Banking",2026-07-21,3.7
+932,Jeans,Accessories,Levis,Women,L,2155.00,1,Lucknow,UPI,2026-07-22,3.8
+933,T-Shirt,"Indian Wear",Roadster,Men,XL,2292.00,2,Bangalore,Card,2026-07-23,3.9
+934,Handbag,Activewear,Lavie,Women,28,2429.00,3,Jaipur,COD,2026-07-24,4.0
+935,Saree,"Formal Wear",H&M,Men,30,2566.00,4,Bareilly,"Net Banking",2026-07-25,4.1
+936,Hoodie,"Ethnic Wear",Nike,Women,S,2703.00,1,Pune,UPI,2026-07-26,4.2
+937,Sneakers,Footwear,"Mast & Harbour",Men,M,2840.00,2,Hyderabad,Card,2026-07-27,4.3
+938,Dress,"Western Wear",Wrogn,Women,L,2977.00,3,Chennai,COD,2026-07-28,4.4
+939,Shirt,Topwear,HRX,Men,XL,3114.00,4,Kolkata,"Net Banking",2026-07-29,4.5
+940,"Kurta Set",Accessories,Libas,Women,28,3251.00,1,Agra,UPI,2026-07-30,4.6
+941,"Running Shoes","Indian Wear",Puma,Men,30,3388.00,2,Noida,Card,2026-07-31,4.7
+942,Jeans,Activewear,Levis,Women,S,3525.00,3,Gurgaon,COD,2026-08-01,4.8
+943,T-Shirt,"Formal Wear",Roadster,Men,M,3662.00,4,Ahmedabad,"Net Banking",2026-08-02,4.9
+944,Handbag,"Ethnic Wear",Lavie,Women,L,3799.00,1,Chandigarh,UPI,2026-08-03,5.0
+945,Saree,Footwear,H&M,Men,XL,3936.00,2,Delhi,Card,2026-08-04,3.0
+946,Hoodie,"Western Wear",Nike,Women,28,4073.00,3,Mumbai,COD,2026-08-05,3.1
+947,Sneakers,Topwear,"Mast & Harbour",Men,30,4210.00,4,Lucknow,"Net Banking",2026-08-06,3.2
+948,Dress,Accessories,Wrogn,Women,S,4347.00,1,Bangalore,UPI,2026-08-07,3.3
+949,Shirt,"Indian Wear",HRX,Men,M,4484.00,2,Jaipur,Card,2026-08-08,3.4
+950,"Kurta Set",Activewear,Libas,Women,L,4621.00,3,Bareilly,COD,2026-08-09,3.5
+951,"Running Shoes","Formal Wear",Puma,Men,XL,4758.00,4,Pune,"Net Banking",2026-08-10,3.6
+952,Jeans,"Ethnic Wear",Levis,Women,28,4895.00,1,Hyderabad,UPI,2026-08-11,3.7
+953,T-Shirt,Footwear,Roadster,Men,30,531.00,2,Chennai,Card,2026-08-12,3.8
+954,Handbag,"Western Wear",Lavie,Women,S,668.00,3,Kolkata,COD,2026-08-13,3.9
+955,Saree,Topwear,H&M,Men,M,805.00,4,Agra,"Net Banking",2026-08-14,4.0
+956,Hoodie,Accessories,Nike,Women,L,942.00,1,Noida,UPI,2026-08-15,4.1
+957,Sneakers,"Indian Wear","Mast & Harbour",Men,XL,1079.00,2,Gurgaon,Card,2026-08-16,4.2
+958,Dress,Activewear,Wrogn,Women,28,1216.00,3,Ahmedabad,COD,2026-08-17,4.3
+959,Shirt,"Formal Wear",HRX,Men,30,1353.00,4,Chandigarh,"Net Banking",2026-08-18,4.4
+960,"Kurta Set","Ethnic Wear",Libas,Women,S,1490.00,1,Delhi,UPI,2026-08-19,4.5
+961,"Running Shoes",Footwear,Puma,Men,M,1627.00,2,Mumbai,Card,2026-08-20,4.6
+962,Jeans,"Western Wear",Levis,Women,L,1764.00,3,Lucknow,COD,2026-08-21,4.7
+963,T-Shirt,Topwear,Roadster,Men,XL,1901.00,4,Bangalore,"Net Banking",2026-08-22,4.8
+964,Handbag,Accessories,Lavie,Women,28,2038.00,1,Jaipur,UPI,2026-08-23,4.9
+965,Saree,"Indian Wear",H&M,Men,30,2175.00,2,Bareilly,Card,2026-08-24,5.0
+966,Hoodie,Activewear,Nike,Women,S,2312.00,3,Pune,COD,2026-08-25,3.0
+967,Sneakers,"Formal Wear","Mast & Harbour",Men,M,2449.00,4,Hyderabad,"Net Banking",2026-08-26,3.1
+968,Dress,"Ethnic Wear",Wrogn,Women,L,2586.00,1,Chennai,UPI,2026-08-27,3.2
+969,Shirt,Footwear,HRX,Men,XL,2723.00,2,Kolkata,Card,2026-08-28,3.3
+970,"Kurta Set","Western Wear",Libas,Women,28,2860.00,3,Agra,COD,2026-08-29,3.4
+971,"Running Shoes",Topwear,Puma,Men,30,2997.00,4,Noida,"Net Banking",2026-08-30,3.5
+972,Jeans,Accessories,Levis,Women,S,3134.00,1,Gurgaon,UPI,2026-08-31,3.6
+973,T-Shirt,"Indian Wear",Roadster,Men,M,3271.00,2,Ahmedabad,Card,2026-09-01,3.7
+974,Handbag,Activewear,Lavie,Women,L,3408.00,3,Chandigarh,COD,2026-09-02,3.8
+975,Saree,"Formal Wear",H&M,Men,XL,3545.00,4,Delhi,"Net Banking",2026-09-03,3.9
+976,Hoodie,"Ethnic Wear",Nike,Women,28,3682.00,1,Mumbai,UPI,2026-09-04,4.0
+977,Sneakers,Footwear,"Mast & Harbour",Men,30,3819.00,2,Lucknow,Card,2026-09-05,4.1
+978,Dress,"Western Wear",Wrogn,Women,S,3956.00,3,Bangalore,COD,2026-09-06,4.2
+979,Shirt,Topwear,HRX,Men,M,4093.00,4,Jaipur,"Net Banking",2026-09-07,4.3
+980,"Kurta Set",Accessories,Libas,Women,L,4230.00,1,Bareilly,UPI,2026-09-08,4.4
+981,"Running Shoes","Indian Wear",Puma,Men,XL,4367.00,2,Pune,Card,2026-09-09,4.5
+982,Jeans,Activewear,Levis,Women,28,4504.00,3,Hyderabad,COD,2026-09-10,4.6
+983,T-Shirt,"Formal Wear",Roadster,Men,30,4641.00,4,Chennai,"Net Banking",2026-09-11,4.7
+984,Handbag,"Ethnic Wear",Lavie,Women,S,4778.00,1,Kolkata,UPI,2026-09-12,4.8
+985,Saree,Footwear,H&M,Men,M,4915.00,2,Agra,Card,2026-09-13,4.9
+986,Hoodie,"Western Wear",Nike,Women,L,551.00,3,Noida,COD,2026-09-14,5.0
+987,Sneakers,Topwear,"Mast & Harbour",Men,XL,688.00,4,Gurgaon,"Net Banking",2026-09-15,3.0
+988,Dress,Accessories,Wrogn,Women,28,825.00,1,Ahmedabad,UPI,2026-09-16,3.1
+989,Shirt,"Indian Wear",HRX,Men,30,962.00,2,Chandigarh,Card,2026-09-17,3.2
+990,"Kurta Set",Activewear,Libas,Women,S,1099.00,3,Delhi,COD,2026-09-18,3.3
+991,"Running Shoes","Formal Wear",Puma,Men,M,1236.00,4,Mumbai,"Net Banking",2026-09-19,3.4
+992,Jeans,"Ethnic Wear",Levis,Women,L,1373.00,1,Lucknow,UPI,2026-09-20,3.5
+993,T-Shirt,Footwear,Roadster,Men,XL,1510.00,2,Bangalore,Card,2026-09-21,3.6
+994,Handbag,"Western Wear",Lavie,Women,28,1647.00,3,Jaipur,COD,2026-09-22,3.7
+995,Saree,Topwear,H&M,Men,30,1784.00,4,Bareilly,"Net Banking",2026-09-23,3.8
+996,Hoodie,Accessories,Nike,Women,S,1921.00,1,Pune,UPI,2026-09-24,3.9
+997,Sneakers,"Indian Wear","Mast & Harbour",Men,M,2058.00,2,Hyderabad,Card,2026-09-25,4.0
+998,Dress,Activewear,Wrogn,Women,L,2195.00,3,Chennai,COD,2026-09-26,4.1
+999,Shirt,"Formal Wear",HRX,Men,XL,2332.00,4,Kolkata,"Net Banking",2026-09-27,4.2
+1000,"Kurta Set","Ethnic Wear",Libas,Women,28,2469.00,1,Agra,UPI,2026-09-28,4.3
